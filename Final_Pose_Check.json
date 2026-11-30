@@ -1,0 +1,12 @@
+{
+  "pose_deg": {
+    "Left DS3240 shoulder lift 0 to 95 deg": 17.0,
+    "Left M5 adjustable elbow": 7.0,
+    "Left MG996R grip 0 to 55 deg": -24.0,
+    "Right DS3240 shoulder lift 0 to 95 deg": 17.0,
+    "Right M5 adjustable elbow": 7.0,
+    "Right MG996R grip 0 to 55 deg": -24.0
+  },
+  "archive_bytes": 25639719,
+  "success": true
+}

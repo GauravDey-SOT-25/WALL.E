@@ -1,0 +1,5839 @@
+{
+  "connector_of_pet_body_to_bot_body.stl": {
+    "assembly_path": "/connector of pet body to bot body",
+    "size_mm_x_y_z": [
+      208.11107,
+      215.0,
+      77.0
+    ],
+    "native_bbox_min_mm": [
+      -98.24172,
+      -110.0,
+      0.0
+    ]
+  },
+  "Planetary_motor_1.stl": {
+    "assembly_path": "/Planetary motor 1",
+    "size_mm_x_y_z": [
+      45.0,
+      146.0,
+      45.0
+    ],
+    "native_bbox_min_mm": [
+      -61.17917,
+      -92.76302,
+      2.0
+    ]
+  },
+  "Planetary_motor_2.stl": {
+    "assembly_path": "/Planetary motor 2",
+    "size_mm_x_y_z": [
+      45.0,
+      146.0,
+      45.0
+    ],
+    "native_bbox_min_mm": [
+      27.5,
+      -58.0,
+      2.0
+    ]
+  },
+  "Left_forward_tyre_85_x_30_mm.stl": {
+    "assembly_path": "/Left forward tyre 85 x 30 mm",
+    "size_mm_x_y_z": [
+      85.0,
+      30.0,
+      85.0
+    ],
+    "native_bbox_min_mm": [
+      -81.17917,
+      75.0,
+      -18.0
+    ]
+  },
+  "Left_forward_rim_and_26T_sprocket.stl": {
+    "assembly_path": "/Left forward rim and 26T sprocket",
+    "size_mm_x_y_z": [
+      64.0,
+      39.0,
+      64.0
+    ],
+    "native_bbox_min_mm": [
+      -70.67917,
+      66.0,
+      -7.5
+    ]
+  },
+  "Left_forward_plain_bearing.stl": {
+    "assembly_path": "/Left forward plain bearing",
+    "size_mm_x_y_z": [
+      14.0,
+      19.0,
+      14.0
+    ],
+    "native_bbox_min_mm": [
+      -45.67917,
+      66.0,
+      17.5
+    ]
+  },
+  "Left_rearward_tyre_85_x_30_mm.stl": {
+    "assembly_path": "/Left rearward tyre 85 x 30 mm",
+    "size_mm_x_y_z": [
+      85.0,
+      30.0,
+      85.0
+    ],
+    "native_bbox_min_mm": [
+      7.5,
+      75.0,
+      -18.0
+    ]
+  },
+  "Left_rearward_rim_and_26T_sprocket.stl": {
+    "assembly_path": "/Left rearward rim and 26T sprocket",
+    "size_mm_x_y_z": [
+      64.0,
+      39.0,
+      64.0
+    ],
+    "native_bbox_min_mm": [
+      18.0,
+      66.0,
+      -7.5
+    ]
+  },
+  "Left_chain_link_01.stl": {
+    "assembly_path": "/Left chain link 01",
+    "size_mm_x_y_z": [
+      10.869,
+      4.66,
+      5.28041
+    ],
+    "native_bbox_min_mm": [
+      -40.95917,
+      66.67,
+      48.56053
+    ]
+  },
+  "Left_chain_link_02.stl": {
+    "assembly_path": "/Left chain link 02",
+    "size_mm_x_y_z": [
+      10.88064,
+      6.82,
+      5.16995
+    ],
+    "native_bbox_min_mm": [
+      -34.65017,
+      65.59,
+      49.28094
+    ]
+  },
+  "Left_chain_link_03.stl": {
+    "assembly_path": "/Left chain link 03",
+    "size_mm_x_y_z": [
+      10.89034,
+      4.66,
+      5.0593
+    ],
+    "native_bbox_min_mm": [
+      -28.32953,
+      66.67,
+      49.89089
+    ]
+  },
+  "Left_chain_link_04.stl": {
+    "assembly_path": "/Left chain link 04",
+    "size_mm_x_y_z": [
+      10.8981,
+      6.82,
+      4.94851
+    ],
+    "native_bbox_min_mm": [
+      -21.99919,
+      65.59,
+      50.39019
+    ]
+  },
+  "Left_chain_link_05.stl": {
+    "assembly_path": "/Left chain link 05",
+    "size_mm_x_y_z": [
+      10.90393,
+      4.66,
+      4.83759
+    ],
+    "native_bbox_min_mm": [
+      -15.66109,
+      66.67,
+      50.77869
+    ]
+  },
+  "Left_chain_link_06.stl": {
+    "assembly_path": "/Left chain link 06",
+    "size_mm_x_y_z": [
+      10.90781,
+      6.82,
+      4.72659
+    ],
+    "native_bbox_min_mm": [
+      -9.31716,
+      65.59,
+      51.05628
+    ]
+  },
+  "Left_chain_link_07.stl": {
+    "assembly_path": "/Left chain link 07",
+    "size_mm_x_y_z": [
+      10.90976,
+      4.66,
+      4.61553
+    ],
+    "native_bbox_min_mm": [
+      -2.96934,
+      66.67,
+      51.22287
+    ]
+  },
+  "Left_chain_link_08.stl": {
+    "assembly_path": "/Left chain link 08",
+    "size_mm_x_y_z": [
+      10.90976,
+      6.82,
+      4.61553
+    ],
+    "native_bbox_min_mm": [
+      3.38042,
+      65.59,
+      51.22287
+    ]
+  },
+  "Left_chain_link_09.stl": {
+    "assembly_path": "/Left chain link 09",
+    "size_mm_x_y_z": [
+      10.90781,
+      4.66,
+      4.72659
+    ],
+    "native_bbox_min_mm": [
+      9.73017,
+      66.67,
+      51.05628
+    ]
+  },
+  "Left_chain_link_10.stl": {
+    "assembly_path": "/Left chain link 10",
+    "size_mm_x_y_z": [
+      10.90393,
+      6.82,
+      4.83759
+    ],
+    "native_bbox_min_mm": [
+      16.07799,
+      65.59,
+      50.77869
+    ]
+  },
+  "Left_chain_link_11.stl": {
+    "assembly_path": "/Left chain link 11",
+    "size_mm_x_y_z": [
+      10.8981,
+      4.66,
+      4.94851
+    ],
+    "native_bbox_min_mm": [
+      22.42192,
+      66.67,
+      50.39019
+    ]
+  },
+  "Left_chain_link_12.stl": {
+    "assembly_path": "/Left chain link 12",
+    "size_mm_x_y_z": [
+      10.89034,
+      6.82,
+      5.0593
+    ],
+    "native_bbox_min_mm": [
+      28.76002,
+      65.59,
+      49.89089
+    ]
+  },
+  "Left_chain_link_13.stl": {
+    "assembly_path": "/Left chain link 13",
+    "size_mm_x_y_z": [
+      10.88064,
+      4.66,
+      5.16995
+    ],
+    "native_bbox_min_mm": [
+      35.09036,
+      66.67,
+      49.28094
+    ]
+  },
+  "Left_chain_link_14.stl": {
+    "assembly_path": "/Left chain link 14",
+    "size_mm_x_y_z": [
+      10.869,
+      6.82,
+      5.28041
+    ],
+    "native_bbox_min_mm": [
+      41.411,
+      65.59,
+      48.56053
+    ]
+  },
+  "Left_chain_link_15.stl": {
+    "assembly_path": "/Left chain link 15",
+    "size_mm_x_y_z": [
+      10.8637,
+      4.66,
+      5.32541
+    ],
+    "native_bbox_min_mm": [
+      47.72,
+      66.67,
+      47.79512
+    ]
+  },
+  "Left_chain_link_16.stl": {
+    "assembly_path": "/Left chain link 16",
+    "size_mm_x_y_z": [
+      10.49735,
+      6.82,
+      6.81174
+    ],
+    "native_bbox_min_mm": [
+      54.0237,
+      65.59,
+      45.54338
+    ]
+  },
+  "Left_chain_link_17.stl": {
+    "assembly_path": "/Left chain link 17",
+    "size_mm_x_y_z": [
+      9.78595,
+      4.66,
+      8.16721
+    ],
+    "native_bbox_min_mm": [
+      59.96106,
+      66.67,
+      41.93617
+    ]
+  },
+  "Left_chain_link_18.stl": {
+    "assembly_path": "/Left chain link 18",
+    "size_mm_x_y_z": [
+      8.77083,
+      6.82,
+      9.31304
+    ],
+    "native_bbox_min_mm": [
+      65.187,
+      65.59,
+      37.18313
+    ]
+  },
+  "Left_chain_link_19.stl": {
+    "assembly_path": "/Left chain link 19",
+    "size_mm_x_y_z": [
+      7.51099,
+      4.66,
+      10.18265
+    ],
+    "native_bbox_min_mm": [
+      69.39783,
+      66.67,
+      31.56048
+    ]
+  },
+  "Left_chain_link_20.stl": {
+    "assembly_path": "/Left chain link 20",
+    "size_mm_x_y_z": [
+      6.07965,
+      6.82,
+      10.72548
+    ],
+    "native_bbox_min_mm": [
+      72.34882,
+      65.59,
+      25.395
+    ]
+  },
+  "Left_chain_link_21.stl": {
+    "assembly_path": "/Left chain link 21",
+    "size_mm_x_y_z": [
+      4.56,
+      4.66,
+      10.91
+    ],
+    "native_bbox_min_mm": [
+      73.86848,
+      66.67,
+      19.045
+    ]
+  },
+  "Left_chain_link_22.stl": {
+    "assembly_path": "/Left chain link 22",
+    "size_mm_x_y_z": [
+      6.07965,
+      6.82,
+      10.72548
+    ],
+    "native_bbox_min_mm": [
+      72.34882,
+      65.59,
+      12.87952
+    ]
+  },
+  "Left_chain_link_23.stl": {
+    "assembly_path": "/Left chain link 23",
+    "size_mm_x_y_z": [
+      7.51099,
+      4.66,
+      10.18265
+    ],
+    "native_bbox_min_mm": [
+      69.39783,
+      66.67,
+      7.25687
+    ]
+  },
+  "Left_chain_link_24.stl": {
+    "assembly_path": "/Left chain link 24",
+    "size_mm_x_y_z": [
+      8.77083,
+      6.82,
+      9.31304
+    ],
+    "native_bbox_min_mm": [
+      65.187,
+      65.59,
+      2.50383
+    ]
+  },
+  "Left_chain_link_25.stl": {
+    "assembly_path": "/Left chain link 25",
+    "size_mm_x_y_z": [
+      9.78595,
+      4.66,
+      8.16721
+    ],
+    "native_bbox_min_mm": [
+      59.96106,
+      66.67,
+      -1.10338
+    ]
+  },
+  "Left_chain_link_26.stl": {
+    "assembly_path": "/Left chain link 26",
+    "size_mm_x_y_z": [
+      10.49735,
+      6.82,
+      6.81174
+    ],
+    "native_bbox_min_mm": [
+      54.0237,
+      65.59,
+      -3.35512
+    ]
+  },
+  "Left_chain_link_27.stl": {
+    "assembly_path": "/Left chain link 27",
+    "size_mm_x_y_z": [
+      10.8637,
+      4.66,
+      5.32541
+    ],
+    "native_bbox_min_mm": [
+      47.72,
+      66.67,
+      -4.12053
+    ]
+  },
+  "Left_chain_link_28.stl": {
+    "assembly_path": "/Left chain link 28",
+    "size_mm_x_y_z": [
+      10.869,
+      6.82,
+      5.28041
+    ],
+    "native_bbox_min_mm": [
+      41.411,
+      65.59,
+      -4.84094
+    ]
+  },
+  "Left_chain_link_29.stl": {
+    "assembly_path": "/Left chain link 29",
+    "size_mm_x_y_z": [
+      10.88064,
+      4.66,
+      5.16995
+    ],
+    "native_bbox_min_mm": [
+      35.09036,
+      66.67,
+      -5.45089
+    ]
+  },
+  "Left_chain_link_30.stl": {
+    "assembly_path": "/Left chain link 30",
+    "size_mm_x_y_z": [
+      10.89034,
+      6.82,
+      5.0593
+    ],
+    "native_bbox_min_mm": [
+      28.76002,
+      65.59,
+      -5.95019
+    ]
+  },
+  "Left_chain_link_31.stl": {
+    "assembly_path": "/Left chain link 31",
+    "size_mm_x_y_z": [
+      10.8981,
+      4.66,
+      4.94851
+    ],
+    "native_bbox_min_mm": [
+      22.42192,
+      66.67,
+      -6.33869
+    ]
+  },
+  "Left_chain_link_32.stl": {
+    "assembly_path": "/Left chain link 32",
+    "size_mm_x_y_z": [
+      10.90393,
+      6.82,
+      4.83759
+    ],
+    "native_bbox_min_mm": [
+      16.07799,
+      65.59,
+      -6.61628
+    ]
+  },
+  "Left_chain_link_33.stl": {
+    "assembly_path": "/Left chain link 33",
+    "size_mm_x_y_z": [
+      10.90781,
+      4.66,
+      4.72659
+    ],
+    "native_bbox_min_mm": [
+      9.73017,
+      66.67,
+      -6.78287
+    ]
+  },
+  "Left_chain_link_34.stl": {
+    "assembly_path": "/Left chain link 34",
+    "size_mm_x_y_z": [
+      10.90976,
+      6.82,
+      4.61553
+    ],
+    "native_bbox_min_mm": [
+      3.38042,
+      65.59,
+      -6.83841
+    ]
+  },
+  "Left_chain_link_35.stl": {
+    "assembly_path": "/Left chain link 35",
+    "size_mm_x_y_z": [
+      10.90976,
+      4.66,
+      4.61553
+    ],
+    "native_bbox_min_mm": [
+      -2.96934,
+      66.67,
+      -6.83841
+    ]
+  },
+  "Left_chain_link_36.stl": {
+    "assembly_path": "/Left chain link 36",
+    "size_mm_x_y_z": [
+      10.90781,
+      6.82,
+      4.72659
+    ],
+    "native_bbox_min_mm": [
+      -9.31716,
+      65.59,
+      -6.78287
+    ]
+  },
+  "Left_chain_link_37.stl": {
+    "assembly_path": "/Left chain link 37",
+    "size_mm_x_y_z": [
+      10.90393,
+      4.66,
+      4.83759
+    ],
+    "native_bbox_min_mm": [
+      -15.66109,
+      66.67,
+      -6.61628
+    ]
+  },
+  "Left_chain_link_38.stl": {
+    "assembly_path": "/Left chain link 38",
+    "size_mm_x_y_z": [
+      10.8981,
+      6.82,
+      4.94851
+    ],
+    "native_bbox_min_mm": [
+      -21.99919,
+      65.59,
+      -6.33869
+    ]
+  },
+  "Left_chain_link_39.stl": {
+    "assembly_path": "/Left chain link 39",
+    "size_mm_x_y_z": [
+      10.89034,
+      4.66,
+      5.0593
+    ],
+    "native_bbox_min_mm": [
+      -28.32953,
+      66.67,
+      -5.95019
+    ]
+  },
+  "Left_chain_link_40.stl": {
+    "assembly_path": "/Left chain link 40",
+    "size_mm_x_y_z": [
+      10.88064,
+      6.82,
+      5.16995
+    ],
+    "native_bbox_min_mm": [
+      -34.65017,
+      65.59,
+      -5.45089
+    ]
+  },
+  "Left_chain_link_41.stl": {
+    "assembly_path": "/Left chain link 41",
+    "size_mm_x_y_z": [
+      10.869,
+      4.66,
+      5.28041
+    ],
+    "native_bbox_min_mm": [
+      -40.95917,
+      66.67,
+      -4.84094
+    ]
+  },
+  "Left_chain_link_42.stl": {
+    "assembly_path": "/Left chain link 42",
+    "size_mm_x_y_z": [
+      10.8637,
+      6.82,
+      5.32541
+    ],
+    "native_bbox_min_mm": [
+      -47.26287,
+      65.59,
+      -4.12053
+    ]
+  },
+  "Left_chain_link_43.stl": {
+    "assembly_path": "/Left chain link 43",
+    "size_mm_x_y_z": [
+      10.49735,
+      4.66,
+      6.81174
+    ],
+    "native_bbox_min_mm": [
+      -53.20022,
+      66.67,
+      -3.35512
+    ]
+  },
+  "Left_chain_link_44.stl": {
+    "assembly_path": "/Left chain link 44",
+    "size_mm_x_y_z": [
+      9.78595,
+      6.82,
+      8.16721
+    ],
+    "native_bbox_min_mm": [
+      -58.42617,
+      65.59,
+      -1.10338
+    ]
+  },
+  "Left_chain_link_45.stl": {
+    "assembly_path": "/Left chain link 45",
+    "size_mm_x_y_z": [
+      8.77083,
+      4.66,
+      9.31304
+    ],
+    "native_bbox_min_mm": [
+      -62.637,
+      66.67,
+      2.50383
+    ]
+  },
+  "Left_chain_link_46.stl": {
+    "assembly_path": "/Left chain link 46",
+    "size_mm_x_y_z": [
+      7.51099,
+      6.82,
+      10.18265
+    ],
+    "native_bbox_min_mm": [
+      -65.58799,
+      65.59,
+      7.25687
+    ]
+  },
+  "Left_chain_link_47.stl": {
+    "assembly_path": "/Left chain link 47",
+    "size_mm_x_y_z": [
+      6.07965,
+      4.66,
+      10.72548
+    ],
+    "native_bbox_min_mm": [
+      -67.10765,
+      66.67,
+      12.87952
+    ]
+  },
+  "Left_chain_link_48.stl": {
+    "assembly_path": "/Left chain link 48",
+    "size_mm_x_y_z": [
+      4.56,
+      6.82,
+      10.91
+    ],
+    "native_bbox_min_mm": [
+      -67.10765,
+      65.59,
+      19.045
+    ]
+  },
+  "Left_chain_link_49.stl": {
+    "assembly_path": "/Left chain link 49",
+    "size_mm_x_y_z": [
+      6.07965,
+      4.66,
+      10.72548
+    ],
+    "native_bbox_min_mm": [
+      -67.10765,
+      66.67,
+      25.395
+    ]
+  },
+  "Left_chain_link_50.stl": {
+    "assembly_path": "/Left chain link 50",
+    "size_mm_x_y_z": [
+      7.51099,
+      6.82,
+      10.18265
+    ],
+    "native_bbox_min_mm": [
+      -65.58799,
+      65.59,
+      31.56048
+    ]
+  },
+  "Left_chain_link_51.stl": {
+    "assembly_path": "/Left chain link 51",
+    "size_mm_x_y_z": [
+      8.77083,
+      4.66,
+      9.31304
+    ],
+    "native_bbox_min_mm": [
+      -62.637,
+      66.67,
+      37.18313
+    ]
+  },
+  "Left_chain_link_52.stl": {
+    "assembly_path": "/Left chain link 52",
+    "size_mm_x_y_z": [
+      9.78595,
+      6.82,
+      8.16721
+    ],
+    "native_bbox_min_mm": [
+      -58.42617,
+      65.59,
+      41.93617
+    ]
+  },
+  "Left_chain_link_53.stl": {
+    "assembly_path": "/Left chain link 53",
+    "size_mm_x_y_z": [
+      10.49735,
+      4.66,
+      6.81174
+    ],
+    "native_bbox_min_mm": [
+      -53.20022,
+      66.67,
+      45.54338
+    ]
+  },
+  "Left_chain_link_54.stl": {
+    "assembly_path": "/Left chain link 54",
+    "size_mm_x_y_z": [
+      10.8637,
+      6.82,
+      5.32541
+    ],
+    "native_bbox_min_mm": [
+      -47.26287,
+      65.59,
+      47.79512
+    ]
+  },
+  "Right_forward_tyre_85_x_30_mm.stl": {
+    "assembly_path": "/Right forward tyre 85 x 30 mm",
+    "size_mm_x_y_z": [
+      85.0,
+      30.0,
+      85.0
+    ],
+    "native_bbox_min_mm": [
+      -81.17917,
+      -110.0,
+      -18.0
+    ]
+  },
+  "Right_forward_rim_and_26T_sprocket.stl": {
+    "assembly_path": "/Right forward rim and 26T sprocket",
+    "size_mm_x_y_z": [
+      64.0,
+      39.0,
+      64.0
+    ],
+    "native_bbox_min_mm": [
+      -70.67917,
+      -110.0,
+      -7.5
+    ]
+  },
+  "Right_rearward_tyre_85_x_30_mm.stl": {
+    "assembly_path": "/Right rearward tyre 85 x 30 mm",
+    "size_mm_x_y_z": [
+      85.0,
+      30.0,
+      85.0
+    ],
+    "native_bbox_min_mm": [
+      7.5,
+      -110.0,
+      -18.0
+    ]
+  },
+  "Right_rearward_rim_and_26T_sprocket.stl": {
+    "assembly_path": "/Right rearward rim and 26T sprocket",
+    "size_mm_x_y_z": [
+      64.0,
+      39.0,
+      64.0
+    ],
+    "native_bbox_min_mm": [
+      18.0,
+      -110.0,
+      -7.5
+    ]
+  },
+  "Right_rearward_plain_bearing.stl": {
+    "assembly_path": "/Right rearward plain bearing",
+    "size_mm_x_y_z": [
+      14.0,
+      19.0,
+      14.0
+    ],
+    "native_bbox_min_mm": [
+      43.0,
+      -90.0,
+      17.5
+    ]
+  },
+  "Right_chain_link_01.stl": {
+    "assembly_path": "/Right chain link 01",
+    "size_mm_x_y_z": [
+      10.869,
+      4.66,
+      5.28041
+    ],
+    "native_bbox_min_mm": [
+      -40.95917,
+      -76.33,
+      48.56053
+    ]
+  },
+  "Right_chain_link_02.stl": {
+    "assembly_path": "/Right chain link 02",
+    "size_mm_x_y_z": [
+      10.88064,
+      6.82,
+      5.16995
+    ],
+    "native_bbox_min_mm": [
+      -34.65017,
+      -77.41,
+      49.28094
+    ]
+  },
+  "Right_chain_link_03.stl": {
+    "assembly_path": "/Right chain link 03",
+    "size_mm_x_y_z": [
+      10.89034,
+      4.66,
+      5.0593
+    ],
+    "native_bbox_min_mm": [
+      -28.32953,
+      -76.33,
+      49.89089
+    ]
+  },
+  "Right_chain_link_04.stl": {
+    "assembly_path": "/Right chain link 04",
+    "size_mm_x_y_z": [
+      10.8981,
+      6.82,
+      4.94851
+    ],
+    "native_bbox_min_mm": [
+      -21.99919,
+      -77.41,
+      50.39019
+    ]
+  },
+  "Right_chain_link_05.stl": {
+    "assembly_path": "/Right chain link 05",
+    "size_mm_x_y_z": [
+      10.90393,
+      4.66,
+      4.83759
+    ],
+    "native_bbox_min_mm": [
+      -15.66109,
+      -76.33,
+      50.77869
+    ]
+  },
+  "Right_chain_link_06.stl": {
+    "assembly_path": "/Right chain link 06",
+    "size_mm_x_y_z": [
+      10.90781,
+      6.82,
+      4.72659
+    ],
+    "native_bbox_min_mm": [
+      -9.31716,
+      -77.41,
+      51.05628
+    ]
+  },
+  "Right_chain_link_07.stl": {
+    "assembly_path": "/Right chain link 07",
+    "size_mm_x_y_z": [
+      10.90976,
+      4.66,
+      4.61553
+    ],
+    "native_bbox_min_mm": [
+      -2.96934,
+      -76.33,
+      51.22287
+    ]
+  },
+  "Right_chain_link_08.stl": {
+    "assembly_path": "/Right chain link 08",
+    "size_mm_x_y_z": [
+      10.90976,
+      6.82,
+      4.61553
+    ],
+    "native_bbox_min_mm": [
+      3.38042,
+      -77.41,
+      51.22287
+    ]
+  },
+  "Right_chain_link_09.stl": {
+    "assembly_path": "/Right chain link 09",
+    "size_mm_x_y_z": [
+      10.90781,
+      4.66,
+      4.72659
+    ],
+    "native_bbox_min_mm": [
+      9.73017,
+      -76.33,
+      51.05628
+    ]
+  },
+  "Right_chain_link_10.stl": {
+    "assembly_path": "/Right chain link 10",
+    "size_mm_x_y_z": [
+      10.90393,
+      6.82,
+      4.83759
+    ],
+    "native_bbox_min_mm": [
+      16.07799,
+      -77.41,
+      50.77869
+    ]
+  },
+  "Right_chain_link_11.stl": {
+    "assembly_path": "/Right chain link 11",
+    "size_mm_x_y_z": [
+      10.8981,
+      4.66,
+      4.94851
+    ],
+    "native_bbox_min_mm": [
+      22.42192,
+      -76.33,
+      50.39019
+    ]
+  },
+  "Right_chain_link_12.stl": {
+    "assembly_path": "/Right chain link 12",
+    "size_mm_x_y_z": [
+      10.89034,
+      6.82,
+      5.0593
+    ],
+    "native_bbox_min_mm": [
+      28.76002,
+      -77.41,
+      49.89089
+    ]
+  },
+  "Right_chain_link_13.stl": {
+    "assembly_path": "/Right chain link 13",
+    "size_mm_x_y_z": [
+      10.88064,
+      4.66,
+      5.16995
+    ],
+    "native_bbox_min_mm": [
+      35.09036,
+      -76.33,
+      49.28094
+    ]
+  },
+  "Right_chain_link_14.stl": {
+    "assembly_path": "/Right chain link 14",
+    "size_mm_x_y_z": [
+      10.869,
+      6.82,
+      5.28041
+    ],
+    "native_bbox_min_mm": [
+      41.411,
+      -77.41,
+      48.56053
+    ]
+  },
+  "Right_chain_link_15.stl": {
+    "assembly_path": "/Right chain link 15",
+    "size_mm_x_y_z": [
+      10.8637,
+      4.66,
+      5.32541
+    ],
+    "native_bbox_min_mm": [
+      47.72,
+      -76.33,
+      47.79512
+    ]
+  },
+  "Right_chain_link_16.stl": {
+    "assembly_path": "/Right chain link 16",
+    "size_mm_x_y_z": [
+      10.49735,
+      6.82,
+      6.81174
+    ],
+    "native_bbox_min_mm": [
+      54.0237,
+      -77.41,
+      45.54338
+    ]
+  },
+  "Right_chain_link_17.stl": {
+    "assembly_path": "/Right chain link 17",
+    "size_mm_x_y_z": [
+      9.78595,
+      4.66,
+      8.16721
+    ],
+    "native_bbox_min_mm": [
+      59.96106,
+      -76.33,
+      41.93617
+    ]
+  },
+  "Right_chain_link_18.stl": {
+    "assembly_path": "/Right chain link 18",
+    "size_mm_x_y_z": [
+      8.77083,
+      6.82,
+      9.31304
+    ],
+    "native_bbox_min_mm": [
+      65.187,
+      -77.41,
+      37.18313
+    ]
+  },
+  "Right_chain_link_19.stl": {
+    "assembly_path": "/Right chain link 19",
+    "size_mm_x_y_z": [
+      7.51099,
+      4.66,
+      10.18265
+    ],
+    "native_bbox_min_mm": [
+      69.39783,
+      -76.33,
+      31.56048
+    ]
+  },
+  "Right_chain_link_20.stl": {
+    "assembly_path": "/Right chain link 20",
+    "size_mm_x_y_z": [
+      6.07965,
+      6.82,
+      10.72548
+    ],
+    "native_bbox_min_mm": [
+      72.34882,
+      -77.41,
+      25.395
+    ]
+  },
+  "Right_chain_link_21.stl": {
+    "assembly_path": "/Right chain link 21",
+    "size_mm_x_y_z": [
+      4.56,
+      4.66,
+      10.91
+    ],
+    "native_bbox_min_mm": [
+      73.86848,
+      -76.33,
+      19.045
+    ]
+  },
+  "Right_chain_link_22.stl": {
+    "assembly_path": "/Right chain link 22",
+    "size_mm_x_y_z": [
+      6.07965,
+      6.82,
+      10.72548
+    ],
+    "native_bbox_min_mm": [
+      72.34882,
+      -77.41,
+      12.87952
+    ]
+  },
+  "Right_chain_link_23.stl": {
+    "assembly_path": "/Right chain link 23",
+    "size_mm_x_y_z": [
+      7.51099,
+      4.66,
+      10.18265
+    ],
+    "native_bbox_min_mm": [
+      69.39783,
+      -76.33,
+      7.25687
+    ]
+  },
+  "Right_chain_link_24.stl": {
+    "assembly_path": "/Right chain link 24",
+    "size_mm_x_y_z": [
+      8.77083,
+      6.82,
+      9.31304
+    ],
+    "native_bbox_min_mm": [
+      65.187,
+      -77.41,
+      2.50383
+    ]
+  },
+  "Right_chain_link_25.stl": {
+    "assembly_path": "/Right chain link 25",
+    "size_mm_x_y_z": [
+      9.78595,
+      4.66,
+      8.16721
+    ],
+    "native_bbox_min_mm": [
+      59.96106,
+      -76.33,
+      -1.10338
+    ]
+  },
+  "Right_chain_link_26.stl": {
+    "assembly_path": "/Right chain link 26",
+    "size_mm_x_y_z": [
+      10.49735,
+      6.82,
+      6.81174
+    ],
+    "native_bbox_min_mm": [
+      54.0237,
+      -77.41,
+      -3.35512
+    ]
+  },
+  "Right_chain_link_27.stl": {
+    "assembly_path": "/Right chain link 27",
+    "size_mm_x_y_z": [
+      10.8637,
+      4.66,
+      5.32541
+    ],
+    "native_bbox_min_mm": [
+      47.72,
+      -76.33,
+      -4.12053
+    ]
+  },
+  "Right_chain_link_28.stl": {
+    "assembly_path": "/Right chain link 28",
+    "size_mm_x_y_z": [
+      10.869,
+      6.82,
+      5.28041
+    ],
+    "native_bbox_min_mm": [
+      41.411,
+      -77.41,
+      -4.84094
+    ]
+  },
+  "Right_chain_link_29.stl": {
+    "assembly_path": "/Right chain link 29",
+    "size_mm_x_y_z": [
+      10.88064,
+      4.66,
+      5.16995
+    ],
+    "native_bbox_min_mm": [
+      35.09036,
+      -76.33,
+      -5.45089
+    ]
+  },
+  "Right_chain_link_30.stl": {
+    "assembly_path": "/Right chain link 30",
+    "size_mm_x_y_z": [
+      10.89034,
+      6.82,
+      5.0593
+    ],
+    "native_bbox_min_mm": [
+      28.76002,
+      -77.41,
+      -5.95019
+    ]
+  },
+  "Right_chain_link_31.stl": {
+    "assembly_path": "/Right chain link 31",
+    "size_mm_x_y_z": [
+      10.8981,
+      4.66,
+      4.94851
+    ],
+    "native_bbox_min_mm": [
+      22.42192,
+      -76.33,
+      -6.33869
+    ]
+  },
+  "Right_chain_link_32.stl": {
+    "assembly_path": "/Right chain link 32",
+    "size_mm_x_y_z": [
+      10.90393,
+      6.82,
+      4.83759
+    ],
+    "native_bbox_min_mm": [
+      16.07799,
+      -77.41,
+      -6.61628
+    ]
+  },
+  "Right_chain_link_33.stl": {
+    "assembly_path": "/Right chain link 33",
+    "size_mm_x_y_z": [
+      10.90781,
+      4.66,
+      4.72659
+    ],
+    "native_bbox_min_mm": [
+      9.73017,
+      -76.33,
+      -6.78287
+    ]
+  },
+  "Right_chain_link_34.stl": {
+    "assembly_path": "/Right chain link 34",
+    "size_mm_x_y_z": [
+      10.90976,
+      6.82,
+      4.61553
+    ],
+    "native_bbox_min_mm": [
+      3.38042,
+      -77.41,
+      -6.83841
+    ]
+  },
+  "Right_chain_link_35.stl": {
+    "assembly_path": "/Right chain link 35",
+    "size_mm_x_y_z": [
+      10.90976,
+      4.66,
+      4.61553
+    ],
+    "native_bbox_min_mm": [
+      -2.96934,
+      -76.33,
+      -6.83841
+    ]
+  },
+  "Right_chain_link_36.stl": {
+    "assembly_path": "/Right chain link 36",
+    "size_mm_x_y_z": [
+      10.90781,
+      6.82,
+      4.72659
+    ],
+    "native_bbox_min_mm": [
+      -9.31716,
+      -77.41,
+      -6.78287
+    ]
+  },
+  "Right_chain_link_37.stl": {
+    "assembly_path": "/Right chain link 37",
+    "size_mm_x_y_z": [
+      10.90393,
+      4.66,
+      4.83759
+    ],
+    "native_bbox_min_mm": [
+      -15.66109,
+      -76.33,
+      -6.61628
+    ]
+  },
+  "Right_chain_link_38.stl": {
+    "assembly_path": "/Right chain link 38",
+    "size_mm_x_y_z": [
+      10.8981,
+      6.82,
+      4.94851
+    ],
+    "native_bbox_min_mm": [
+      -21.99919,
+      -77.41,
+      -6.33869
+    ]
+  },
+  "Right_chain_link_39.stl": {
+    "assembly_path": "/Right chain link 39",
+    "size_mm_x_y_z": [
+      10.89034,
+      4.66,
+      5.0593
+    ],
+    "native_bbox_min_mm": [
+      -28.32953,
+      -76.33,
+      -5.95019
+    ]
+  },
+  "Right_chain_link_40.stl": {
+    "assembly_path": "/Right chain link 40",
+    "size_mm_x_y_z": [
+      10.88064,
+      6.82,
+      5.16995
+    ],
+    "native_bbox_min_mm": [
+      -34.65017,
+      -77.41,
+      -5.45089
+    ]
+  },
+  "Right_chain_link_41.stl": {
+    "assembly_path": "/Right chain link 41",
+    "size_mm_x_y_z": [
+      10.869,
+      4.66,
+      5.28041
+    ],
+    "native_bbox_min_mm": [
+      -40.95917,
+      -76.33,
+      -4.84094
+    ]
+  },
+  "Right_chain_link_42.stl": {
+    "assembly_path": "/Right chain link 42",
+    "size_mm_x_y_z": [
+      10.8637,
+      6.82,
+      5.32541
+    ],
+    "native_bbox_min_mm": [
+      -47.26287,
+      -77.41,
+      -4.12053
+    ]
+  },
+  "Right_chain_link_43.stl": {
+    "assembly_path": "/Right chain link 43",
+    "size_mm_x_y_z": [
+      10.49735,
+      4.66,
+      6.81174
+    ],
+    "native_bbox_min_mm": [
+      -53.20022,
+      -76.33,
+      -3.35512
+    ]
+  },
+  "Right_chain_link_44.stl": {
+    "assembly_path": "/Right chain link 44",
+    "size_mm_x_y_z": [
+      9.78595,
+      6.82,
+      8.16721
+    ],
+    "native_bbox_min_mm": [
+      -58.42617,
+      -77.41,
+      -1.10338
+    ]
+  },
+  "Right_chain_link_45.stl": {
+    "assembly_path": "/Right chain link 45",
+    "size_mm_x_y_z": [
+      8.77083,
+      4.66,
+      9.31304
+    ],
+    "native_bbox_min_mm": [
+      -62.637,
+      -76.33,
+      2.50383
+    ]
+  },
+  "Right_chain_link_46.stl": {
+    "assembly_path": "/Right chain link 46",
+    "size_mm_x_y_z": [
+      7.51099,
+      6.82,
+      10.18265
+    ],
+    "native_bbox_min_mm": [
+      -65.58799,
+      -77.41,
+      7.25687
+    ]
+  },
+  "Right_chain_link_47.stl": {
+    "assembly_path": "/Right chain link 47",
+    "size_mm_x_y_z": [
+      6.07965,
+      4.66,
+      10.72548
+    ],
+    "native_bbox_min_mm": [
+      -67.10765,
+      -76.33,
+      12.87952
+    ]
+  },
+  "Right_chain_link_48.stl": {
+    "assembly_path": "/Right chain link 48",
+    "size_mm_x_y_z": [
+      4.56,
+      6.82,
+      10.91
+    ],
+    "native_bbox_min_mm": [
+      -67.10765,
+      -77.41,
+      19.045
+    ]
+  },
+  "Right_chain_link_49.stl": {
+    "assembly_path": "/Right chain link 49",
+    "size_mm_x_y_z": [
+      6.07965,
+      4.66,
+      10.72548
+    ],
+    "native_bbox_min_mm": [
+      -67.10765,
+      -76.33,
+      25.395
+    ]
+  },
+  "Right_chain_link_50.stl": {
+    "assembly_path": "/Right chain link 50",
+    "size_mm_x_y_z": [
+      7.51099,
+      6.82,
+      10.18265
+    ],
+    "native_bbox_min_mm": [
+      -65.58799,
+      -77.41,
+      31.56048
+    ]
+  },
+  "Right_chain_link_51.stl": {
+    "assembly_path": "/Right chain link 51",
+    "size_mm_x_y_z": [
+      8.77083,
+      4.66,
+      9.31304
+    ],
+    "native_bbox_min_mm": [
+      -62.637,
+      -76.33,
+      37.18313
+    ]
+  },
+  "Right_chain_link_52.stl": {
+    "assembly_path": "/Right chain link 52",
+    "size_mm_x_y_z": [
+      9.78595,
+      6.82,
+      8.16721
+    ],
+    "native_bbox_min_mm": [
+      -58.42617,
+      -77.41,
+      41.93617
+    ]
+  },
+  "Right_chain_link_53.stl": {
+    "assembly_path": "/Right chain link 53",
+    "size_mm_x_y_z": [
+      10.49735,
+      4.66,
+      6.81174
+    ],
+    "native_bbox_min_mm": [
+      -53.20022,
+      -76.33,
+      45.54338
+    ]
+  },
+  "Right_chain_link_54.stl": {
+    "assembly_path": "/Right chain link 54",
+    "size_mm_x_y_z": [
+      10.8637,
+      6.82,
+      5.32541
+    ],
+    "native_bbox_min_mm": [
+      -47.26287,
+      -77.41,
+      47.79512
+    ]
+  },
+  "Port_wheel-arch_guard.stl": {
+    "assembly_path": "/Port wheel-arch guard",
+    "size_mm_x_y_z": [
+      208.111,
+      6.5,
+      65.0
+    ],
+    "native_bbox_min_mm": [
+      -98.242,
+      105.0,
+      12.0
+    ]
+  },
+  "Starboard_wheel-arch_guard.stl": {
+    "assembly_path": "/Starboard wheel-arch guard",
+    "size_mm_x_y_z": [
+      208.111,
+      6.5,
+      65.0
+    ],
+    "native_bbox_min_mm": [
+      -98.242,
+      -116.5,
+      12.0
+    ]
+  },
+  "Guard_socket_screw_1.stl": {
+    "assembly_path": "/Guard socket screw 1",
+    "size_mm_x_y_z": [
+      6.36,
+      11.5,
+      6.36
+    ],
+    "native_bbox_min_mm": [
+      -96.422,
+      100.0,
+      21.82
+    ]
+  },
+  "Guard_socket_screw_2.stl": {
+    "assembly_path": "/Guard socket screw 2",
+    "size_mm_x_y_z": [
+      6.36,
+      11.5,
+      6.36
+    ],
+    "native_bbox_min_mm": [
+      -96.422,
+      100.0,
+      59.82
+    ]
+  },
+  "Guard_socket_screw_3.stl": {
+    "assembly_path": "/Guard socket screw 3",
+    "size_mm_x_y_z": [
+      6.36,
+      11.5,
+      6.36
+    ],
+    "native_bbox_min_mm": [
+      101.689,
+      100.0,
+      21.82
+    ]
+  },
+  "Guard_socket_screw_4.stl": {
+    "assembly_path": "/Guard socket screw 4",
+    "size_mm_x_y_z": [
+      6.36,
+      11.5,
+      6.36
+    ],
+    "native_bbox_min_mm": [
+      101.689,
+      100.0,
+      59.82
+    ]
+  },
+  "Guard_socket_screw_5.stl": {
+    "assembly_path": "/Guard socket screw 5",
+    "size_mm_x_y_z": [
+      6.36,
+      11.5,
+      6.36
+    ],
+    "native_bbox_min_mm": [
+      -96.422,
+      -116.5,
+      21.82
+    ]
+  },
+  "Guard_socket_screw_6.stl": {
+    "assembly_path": "/Guard socket screw 6",
+    "size_mm_x_y_z": [
+      6.36,
+      11.5,
+      6.36
+    ],
+    "native_bbox_min_mm": [
+      -96.422,
+      -116.5,
+      59.82
+    ]
+  },
+  "Guard_socket_screw_7.stl": {
+    "assembly_path": "/Guard socket screw 7",
+    "size_mm_x_y_z": [
+      6.36,
+      11.5,
+      6.36
+    ],
+    "native_bbox_min_mm": [
+      101.689,
+      -116.5,
+      21.82
+    ]
+  },
+  "Guard_socket_screw_8.stl": {
+    "assembly_path": "/Guard socket screw 8",
+    "size_mm_x_y_z": [
+      6.36,
+      11.5,
+      6.36
+    ],
+    "native_bbox_min_mm": [
+      101.689,
+      -116.5,
+      59.82
+    ]
+  },
+  "Torso_foot.stl": {
+    "assembly_path": "/Torso foot",
+    "size_mm_x_y_z": [
+      190.5241,
+      212.4538,
+      18.67704
+    ],
+    "native_bbox_min_mm": [
+      -89.44855,
+      -108.7269,
+      77.0
+    ]
+  },
+  "Folded_ochre_torso_housing.stl": {
+    "assembly_path": "/Folded ochre torso housing",
+    "size_mm_x_y_z": [
+      202.24866,
+      222.8174,
+      263.81319
+    ],
+    "native_bbox_min_mm": [
+      -95.31083,
+      -113.9087,
+      95.67704
+    ]
+  },
+  "Front_hatch_perimeter_seal.stl": {
+    "assembly_path": "/Front hatch perimeter seal",
+    "size_mm_x_y_z": [
+      2.34491,
+      199.4993,
+      172.76262
+    ],
+    "native_bbox_min_mm": [
+      -97.65574,
+      -102.24965,
+      105.01556
+    ]
+  },
+  "Compactor_access_hatch.stl": {
+    "assembly_path": "/Compactor access hatch",
+    "size_mm_x_y_z": [
+      3.37081,
+      194.3175,
+      163.4241
+    ],
+    "native_bbox_min_mm": [
+      -101.02655,
+      -99.65875,
+      109.68482
+    ]
+  },
+  "Recessed_finger_pull_surround.stl": {
+    "assembly_path": "/Recessed finger pull surround",
+    "size_mm_x_y_z": [
+      0.87934,
+      54.4089,
+      12.84047
+    ],
+    "native_bbox_min_mm": [
+      -101.9059,
+      -29.70445,
+      248.01165
+    ]
+  },
+  "Finger_pull_lip.stl": {
+    "assembly_path": "/Finger pull lip",
+    "size_mm_x_y_z": [
+      2.63803,
+      55.70435,
+      5.13619
+    ],
+    "native_bbox_min_mm": [
+      -104.54392,
+      -30.35218,
+      256.53305
+    ]
+  },
+  "Hatch_hinge_-53.stl": {
+    "assembly_path": "/Hatch hinge -53",
+    "size_mm_x_y_z": [
+      2.78458,
+      25.909,
+      9.33852
+    ],
+    "native_bbox_min_mm": [
+      -103.81114,
+      53.20435,
+      107.35019
+    ]
+  },
+  "Hatch_hinge_53.stl": {
+    "assembly_path": "/Hatch hinge 53",
+    "size_mm_x_y_z": [
+      2.78458,
+      25.909,
+      9.33852
+    ],
+    "native_bbox_min_mm": [
+      -103.81114,
+      -84.11335,
+      107.35019
+    ]
+  },
+  "Upper_instrument_fascia.stl": {
+    "assembly_path": "/Upper instrument fascia",
+    "size_mm_x_y_z": [
+      2.93114,
+      203.38565,
+      70.0389
+    ],
+    "native_bbox_min_mm": [
+      -98.24197,
+      -104.19282,
+      284.78207
+    ]
+  },
+  "Speaker_grille_rib_1.stl": {
+    "assembly_path": "/Speaker grille rib 1",
+    "size_mm_x_y_z": [
+      1.0259,
+      37.56805,
+      4.4358
+    ],
+    "native_bbox_min_mm": [
+      -99.26787,
+      27.94308,
+      301.24121
+    ]
+  },
+  "Speaker_grille_rib_2.stl": {
+    "assembly_path": "/Speaker grille rib 2",
+    "size_mm_x_y_z": [
+      1.0259,
+      37.56805,
+      4.4358
+    ],
+    "native_bbox_min_mm": [
+      -99.26787,
+      27.94308,
+      311.04666
+    ]
+  },
+  "Speaker_grille_rib_3.stl": {
+    "assembly_path": "/Speaker grille rib 3",
+    "size_mm_x_y_z": [
+      1.0259,
+      37.56805,
+      4.4358
+    ],
+    "native_bbox_min_mm": [
+      -99.26787,
+      27.94308,
+      320.8521
+    ]
+  },
+  "Speaker_grille_rib_4.stl": {
+    "assembly_path": "/Speaker grille rib 4",
+    "size_mm_x_y_z": [
+      1.0259,
+      37.56805,
+      4.4358
+    ],
+    "native_bbox_min_mm": [
+      -99.26787,
+      27.94308,
+      330.65755
+    ]
+  },
+  "Lid_gasket.stl": {
+    "assembly_path": "/Lid gasket",
+    "size_mm_x_y_z": [
+      205.1798,
+      225.4083,
+      4.66926
+    ],
+    "native_bbox_min_mm": [
+      -96.7764,
+      -115.20415,
+      359.49023
+    ]
+  },
+  "Rolled_lid_perimeter.stl": {
+    "assembly_path": "/Rolled lid perimeter",
+    "size_mm_x_y_z": [
+      208.11094,
+      227.9992,
+      9.33852
+    ],
+    "native_bbox_min_mm": [
+      -98.24197,
+      -116.4996,
+      364.15949
+    ]
+  },
+  "Raised_roof_pressing.stl": {
+    "assembly_path": "/Raised roof pressing",
+    "size_mm_x_y_z": [
+      187.59296,
+      209.8629,
+      3.50195
+    ],
+    "native_bbox_min_mm": [
+      -87.98298,
+      -107.43145,
+      373.49801
+    ]
+  },
+  "Port_shoulder_rail.stl": {
+    "assembly_path": "/Port shoulder rail",
+    "size_mm_x_y_z": [
+      159.74713,
+      2.20227,
+      49.02723
+    ],
+    "native_bbox_min_mm": [
+      -72.5945,
+      -116.11097,
+      288.28402
+    ]
+  },
+  "Port_hazard_stripe_1.stl": {
+    "assembly_path": "/Port hazard stripe 1",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      -61.60272,
+      -116.62914,
+      294.12059
+    ]
+  },
+  "Port_hazard_stripe_2.stl": {
+    "assembly_path": "/Port hazard stripe 2",
+    "size_mm_x_y_z": [
+      18.31904,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      -40.35137,
+      -116.62914,
+      294.12059
+    ]
+  },
+  "Port_hazard_stripe_3.stl": {
+    "assembly_path": "/Port hazard stripe 3",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      -20.56676,
+      -116.62914,
+      294.12059
+    ]
+  },
+  "Port_hazard_stripe_4.stl": {
+    "assembly_path": "/Port hazard stripe 4",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      -0.04878,
+      -116.62914,
+      294.12059
+    ]
+  },
+  "Port_hazard_stripe_5.stl": {
+    "assembly_path": "/Port hazard stripe 5",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      20.4692,
+      -116.62914,
+      294.12059
+    ]
+  },
+  "Port_hazard_stripe_6.stl": {
+    "assembly_path": "/Port hazard stripe 6",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      40.98718,
+      -116.62914,
+      294.12059
+    ]
+  },
+  "Port_hazard_stripe_7.stl": {
+    "assembly_path": "/Port hazard stripe 7",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      61.50516,
+      -116.62914,
+      294.12059
+    ]
+  },
+  "Starboard_shoulder_rail.stl": {
+    "assembly_path": "/Starboard shoulder rail",
+    "size_mm_x_y_z": [
+      159.74713,
+      2.20227,
+      49.02723
+    ],
+    "native_bbox_min_mm": [
+      -72.5945,
+      108.9087,
+      288.28402
+    ]
+  },
+  "Starboard_hazard_stripe_1.stl": {
+    "assembly_path": "/Starboard hazard stripe 1",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      -61.60272,
+      111.11097,
+      294.12059
+    ]
+  },
+  "Starboard_hazard_stripe_2.stl": {
+    "assembly_path": "/Starboard hazard stripe 2",
+    "size_mm_x_y_z": [
+      18.31904,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      -40.35137,
+      111.11097,
+      294.12059
+    ]
+  },
+  "Starboard_hazard_stripe_3.stl": {
+    "assembly_path": "/Starboard hazard stripe 3",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      -20.56676,
+      111.11097,
+      294.12059
+    ]
+  },
+  "Starboard_hazard_stripe_4.stl": {
+    "assembly_path": "/Starboard hazard stripe 4",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      -0.04878,
+      111.11097,
+      294.12059
+    ]
+  },
+  "Starboard_hazard_stripe_5.stl": {
+    "assembly_path": "/Starboard hazard stripe 5",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      20.4692,
+      111.11097,
+      294.12059
+    ]
+  },
+  "Starboard_hazard_stripe_6.stl": {
+    "assembly_path": "/Starboard hazard stripe 6",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      40.98718,
+      111.11097,
+      294.12059
+    ]
+  },
+  "Starboard_hazard_stripe_7.stl": {
+    "assembly_path": "/Starboard hazard stripe 7",
+    "size_mm_x_y_z": [
+      19.05241,
+      0.51818,
+      37.35408
+    ],
+    "native_bbox_min_mm": [
+      61.50516,
+      111.11097,
+      294.12059
+    ]
+  },
+  "Hatch_lettering_1.stl": {
+    "assembly_path": "/Hatch lettering 1",
+    "size_mm_x_y_z": [
+      0.36639,
+      10.3636,
+      16.34241
+    ],
+    "native_bbox_min_mm": [
+      -101.39295,
+      -41.3635,
+      131.86381
+    ]
+  },
+  "Hatch_lettering_2.stl": {
+    "assembly_path": "/Hatch lettering 2",
+    "size_mm_x_y_z": [
+      0.36639,
+      9.58633,
+      16.34241
+    ],
+    "native_bbox_min_mm": [
+      -101.39295,
+      -52.24528,
+      131.86381
+    ]
+  },
+  "Hatch_lettering_3.stl": {
+    "assembly_path": "/Hatch lettering 3",
+    "size_mm_x_y_z": [
+      0.36639,
+      7.38407,
+      16.34241
+    ],
+    "native_bbox_min_mm": [
+      -101.39295,
+      -61.70207,
+      131.86381
+    ]
+  },
+  "Hatch_lettering_4.stl": {
+    "assembly_path": "/Hatch lettering 4",
+    "size_mm_x_y_z": [
+      0.36639,
+      7.38406,
+      16.34241
+    ],
+    "native_bbox_min_mm": [
+      -101.39295,
+      -70.77022,
+      131.86381
+    ]
+  },
+  "Red_enamel_badge.stl": {
+    "assembly_path": "/Red enamel badge",
+    "size_mm_x_y_z": [
+      0.65951,
+      14.50904,
+      26.14786
+    ],
+    "native_bbox_min_mm": [
+      -101.68606,
+      -88.77697,
+      126.96108
+    ]
+  },
+  "Hatch_lettering_5.stl": {
+    "assembly_path": "/Hatch lettering 5",
+    "size_mm_x_y_z": [
+      0.36639,
+      7.51361,
+      16.34241
+    ],
+    "native_bbox_min_mm": [
+      -102.05245,
+      -85.14971,
+      131.86381
+    ]
+  },
+  "Badge_separator.stl": {
+    "assembly_path": "/Badge separator",
+    "size_mm_x_y_z": [
+      0.36639,
+      2.20227,
+      3.96887
+    ],
+    "native_bbox_min_mm": [
+      -101.39295,
+      -74.20316,
+      138.05057
+    ]
+  },
+  "Removable_rear_service_panel.stl": {
+    "assembly_path": "/Removable rear service panel",
+    "size_mm_x_y_z": [
+      2.5,
+      186.0,
+      228.0
+    ],
+    "native_bbox_min_mm": [
+      106.93783,
+      -95.5,
+      121.0
+    ]
+  },
+  "Rear_cover_M4_x_8_socket_screw_1.stl": {
+    "assembly_path": "/Rear cover M4 x 8 socket screw 1",
+    "size_mm_x_y_z": [
+      12.0,
+      7.0,
+      7.0
+    ],
+    "native_bbox_min_mm": [
+      101.43783,
+      -92.0,
+      126.5
+    ]
+  },
+  "Rear_cover_M4_x_8_socket_screw_2.stl": {
+    "assembly_path": "/Rear cover M4 x 8 socket screw 2",
+    "size_mm_x_y_z": [
+      12.0,
+      7.0,
+      7.0
+    ],
+    "native_bbox_min_mm": [
+      101.43783,
+      -92.0,
+      231.5
+    ]
+  },
+  "Rear_cover_M4_x_8_socket_screw_3.stl": {
+    "assembly_path": "/Rear cover M4 x 8 socket screw 3",
+    "size_mm_x_y_z": [
+      12.0,
+      7.0,
+      7.0
+    ],
+    "native_bbox_min_mm": [
+      101.43783,
+      -92.0,
+      336.5
+    ]
+  },
+  "Rear_cover_M4_x_8_socket_screw_4.stl": {
+    "assembly_path": "/Rear cover M4 x 8 socket screw 4",
+    "size_mm_x_y_z": [
+      12.0,
+      7.0,
+      7.0
+    ],
+    "native_bbox_min_mm": [
+      101.43783,
+      80.0,
+      126.5
+    ]
+  },
+  "Rear_cover_M4_x_8_socket_screw_5.stl": {
+    "assembly_path": "/Rear cover M4 x 8 socket screw 5",
+    "size_mm_x_y_z": [
+      12.0,
+      7.0,
+      7.0
+    ],
+    "native_bbox_min_mm": [
+      101.43783,
+      80.0,
+      231.5
+    ]
+  },
+  "Rear_cover_M4_x_8_socket_screw_6.stl": {
+    "assembly_path": "/Rear cover M4 x 8 socket screw 6",
+    "size_mm_x_y_z": [
+      12.0,
+      7.0,
+      7.0
+    ],
+    "native_bbox_min_mm": [
+      101.43783,
+      80.0,
+      336.5
+    ]
+  },
+  "MPI3201_removable_front_bezel.stl": {
+    "assembly_path": "/MPI3201 removable front bezel",
+    "size_mm_x_y_z": [
+      3.83114,
+      103.0,
+      62.0
+    ],
+    "native_bbox_min_mm": [
+      -100.74197,
+      -79.5,
+      288.80152
+    ]
+  },
+  "MPI3201_board_envelope.stl": {
+    "assembly_path": "/MPI3201 board envelope",
+    "size_mm_x_y_z": [
+      1.6,
+      84.91,
+      56.54
+    ],
+    "native_bbox_min_mm": [
+      -96.91083,
+      -70.455,
+      291.53152
+    ]
+  },
+  "MPI3201_LCD_frame_envelope.stl": {
+    "assembly_path": "/MPI3201 LCD frame envelope",
+    "size_mm_x_y_z": [
+      3.2,
+      73.4,
+      54.4
+    ],
+    "native_bbox_min_mm": [
+      -100.11083,
+      -61.2,
+      292.60152
+    ]
+  },
+  "MPI3201_resistive_touch_area.stl": {
+    "assembly_path": "/MPI3201 resistive touch area",
+    "size_mm_x_y_z": [
+      0.2,
+      64.8,
+      48.6
+    ],
+    "native_bbox_min_mm": [
+      -100.31083,
+      -56.9,
+      295.50152
+    ]
+  },
+  "MPI3201_26-pin_GPIO_header_envelope.stl": {
+    "assembly_path": "/MPI3201 26-pin GPIO header envelope",
+    "size_mm_x_y_z": [
+      9.0,
+      33.0,
+      5.1
+    ],
+    "native_bbox_min_mm": [
+      -95.31083,
+      -62.5,
+      295.25152
+    ]
+  },
+  "Display_bezel_M4_x_8_screw_1.stl": {
+    "assembly_path": "/Display bezel M4 x 8 screw 1",
+    "size_mm_x_y_z": [
+      12.0,
+      7.0,
+      7.0
+    ],
+    "native_bbox_min_mm": [
+      -104.74197,
+      -78.5,
+      291.30152
+    ]
+  },
+  "Display_bezel_M4_x_8_screw_2.stl": {
+    "assembly_path": "/Display bezel M4 x 8 screw 2",
+    "size_mm_x_y_z": [
+      12.0,
+      7.0,
+      7.0
+    ],
+    "native_bbox_min_mm": [
+      -104.74197,
+      -78.5,
+      341.30152
+    ]
+  },
+  "Display_bezel_M4_x_8_screw_3.stl": {
+    "assembly_path": "/Display bezel M4 x 8 screw 3",
+    "size_mm_x_y_z": [
+      12.0,
+      7.0,
+      7.0
+    ],
+    "native_bbox_min_mm": [
+      -104.74197,
+      15.5,
+      291.30152
+    ]
+  },
+  "Display_bezel_M4_x_8_screw_4.stl": {
+    "assembly_path": "/Display bezel M4 x 8 screw 4",
+    "size_mm_x_y_z": [
+      12.0,
+      7.0,
+      7.0
+    ],
+    "native_bbox_min_mm": [
+      -104.74197,
+      15.5,
+      341.30152
+    ]
+  },
+  "Left_removable_electronics_shelf.stl": {
+    "assembly_path": "/Left removable electronics shelf",
+    "size_mm_x_y_z": [
+      174.0,
+      106.022,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -81.0,
+      -108.822,
+      248.68093
+    ]
+  },
+  "Right_removable_electronics_shelf.stl": {
+    "assembly_path": "/Right removable electronics shelf",
+    "size_mm_x_y_z": [
+      174.0,
+      106.022,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -81.0,
+      -2.2,
+      248.68093
+    ]
+  },
+  "Left_captive_M4_nut_1.stl": {
+    "assembly_path": "/Left captive M4 nut 1",
+    "size_mm_x_y_z": [
+      8.0829,
+      7.0,
+      3.2
+    ],
+    "native_bbox_min_mm": [
+      9.95855,
+      -98.522,
+      245.33093
+    ]
+  },
+  "Left_platform_M4_x_8_screw_1.stl": {
+    "assembly_path": "/Left platform M4 x 8 screw 1",
+    "size_mm_x_y_z": [
+      7.0,
+      7.0,
+      12.0
+    ],
+    "native_bbox_min_mm": [
+      10.5,
+      -98.522,
+      244.68093
+    ]
+  },
+  "Left_captive_M4_nut_2.stl": {
+    "assembly_path": "/Left captive M4 nut 2",
+    "size_mm_x_y_z": [
+      8.0829,
+      7.0,
+      3.2
+    ],
+    "native_bbox_min_mm": [
+      69.95855,
+      -98.522,
+      245.33093
+    ]
+  },
+  "Left_platform_M4_x_8_screw_2.stl": {
+    "assembly_path": "/Left platform M4 x 8 screw 2",
+    "size_mm_x_y_z": [
+      7.0,
+      7.0,
+      12.0
+    ],
+    "native_bbox_min_mm": [
+      70.5,
+      -98.522,
+      244.68093
+    ]
+  },
+  "Right_captive_M4_nut_1.stl": {
+    "assembly_path": "/Right captive M4 nut 1",
+    "size_mm_x_y_z": [
+      8.0829,
+      7.0,
+      3.2
+    ],
+    "native_bbox_min_mm": [
+      9.95855,
+      86.522,
+      245.33093
+    ]
+  },
+  "Right_platform_M4_x_8_screw_1.stl": {
+    "assembly_path": "/Right platform M4 x 8 screw 1",
+    "size_mm_x_y_z": [
+      7.0,
+      7.0,
+      12.0
+    ],
+    "native_bbox_min_mm": [
+      10.5,
+      86.522,
+      244.68093
+    ]
+  },
+  "Right_captive_M4_nut_2.stl": {
+    "assembly_path": "/Right captive M4 nut 2",
+    "size_mm_x_y_z": [
+      8.0829,
+      7.0,
+      3.2
+    ],
+    "native_bbox_min_mm": [
+      69.95855,
+      86.522,
+      245.33093
+    ]
+  },
+  "Right_platform_M4_x_8_screw_2.stl": {
+    "assembly_path": "/Right platform M4 x 8 screw 2",
+    "size_mm_x_y_z": [
+      7.0,
+      7.0,
+      12.0
+    ],
+    "native_bbox_min_mm": [
+      70.5,
+      86.522,
+      244.68093
+    ]
+  },
+  "DS3218MG_rear_case.stl": {
+    "assembly_path": "/DS3218MG rear case",
+    "size_mm_x_y_z": [
+      20.1,
+      7.5,
+      40.2
+    ],
+    "native_bbox_min_mm": [
+      -4.55,
+      -61.5,
+      394.89995
+    ]
+  },
+  "DS3218MG_case_screw_A.stl": {
+    "assembly_path": "/DS3218MG case screw A",
+    "size_mm_x_y_z": [
+      4.0,
+      1.5,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      11.25,
+      -61.5,
+      395.24995
+    ]
+  },
+  "DS3218MG_case_screw_B.stl": {
+    "assembly_path": "/DS3218MG case screw B",
+    "size_mm_x_y_z": [
+      4.0,
+      1.5,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -4.25,
+      -61.5,
+      395.24995
+    ]
+  },
+  "DS3218MG_case_screw_C.stl": {
+    "assembly_path": "/DS3218MG case screw C",
+    "size_mm_x_y_z": [
+      4.0,
+      1.5,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      11.25,
+      -61.5,
+      430.74995
+    ]
+  },
+  "DS3218MG_case_screw_D.stl": {
+    "assembly_path": "/DS3218MG case screw D",
+    "size_mm_x_y_z": [
+      4.0,
+      1.5,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -4.25,
+      -61.5,
+      430.74995
+    ]
+  },
+  "DS3218MG_output_collar.stl": {
+    "assembly_path": "/DS3218MG output collar",
+    "size_mm_x_y_z": [
+      6.0,
+      1.0,
+      6.0
+    ],
+    "native_bbox_min_mm": [
+      2.5,
+      -21.0,
+      421.99995
+    ]
+  },
+  "DS3218MG_spline.stl": {
+    "assembly_path": "/DS3218MG spline",
+    "size_mm_x_y_z": [
+      5.92253,
+      4.4,
+      5.92253
+    ],
+    "native_bbox_min_mm": [
+      2.53874,
+      -20.0,
+      422.03869
+    ]
+  },
+  "DS3218MG_cable_relief.stl": {
+    "assembly_path": "/DS3218MG cable relief",
+    "size_mm_x_y_z": [
+      7.0,
+      4.5,
+      8.0
+    ],
+    "native_bbox_min_mm": [
+      2.0,
+      -58.5,
+      435.09995
+    ]
+  },
+  "DS3218MG_motor_housing.stl": {
+    "assembly_path": "/DS3218MG motor housing",
+    "size_mm_x_y_z": [
+      20.02,
+      20.0,
+      40.0
+    ],
+    "native_bbox_min_mm": [
+      -4.51,
+      -54.0,
+      394.99995
+    ]
+  },
+  "DS3218MG_gear_case_with_ears.stl": {
+    "assembly_path": "/DS3218MG gear case with ears",
+    "size_mm_x_y_z": [
+      20.0,
+      14.0,
+      55.0
+    ],
+    "native_bbox_min_mm": [
+      -4.5,
+      -34.0,
+      387.49995
+    ]
+  },
+  "DS3218MG_motor_core.stl": {
+    "assembly_path": "/DS3218MG motor core",
+    "size_mm_x_y_z": [
+      12.0,
+      20.0,
+      30.0
+    ],
+    "native_bbox_min_mm": [
+      -0.5,
+      -54.0,
+      400.99995
+    ]
+  },
+  "DS3218MG_clamp_horn.stl": {
+    "assembly_path": "/DS3218MG clamp horn",
+    "size_mm_x_y_z": [
+      14.5,
+      6.0,
+      35.53274
+    ],
+    "native_bbox_min_mm": [
+      -1.75,
+      -19.0,
+      417.76722
+    ]
+  },
+  "DS3218MG_shaft_screw.stl": {
+    "assembly_path": "/DS3218MG shaft screw",
+    "size_mm_x_y_z": [
+      6.0,
+      6.6,
+      6.0
+    ],
+    "native_bbox_min_mm": [
+      2.5,
+      -18.8,
+      421.99995
+    ]
+  },
+  "DS3218MG_horn_clamp_A.stl": {
+    "assembly_path": "/DS3218MG horn clamp A",
+    "size_mm_x_y_z": [
+      10.0,
+      3.6,
+      3.6
+    ],
+    "native_bbox_min_mm": [
+      0.25,
+      -18.3,
+      418.19995
+    ]
+  },
+  "DS3218MG_horn_clamp_B.stl": {
+    "assembly_path": "/DS3218MG horn clamp B",
+    "size_mm_x_y_z": [
+      10.0,
+      3.6,
+      3.6
+    ],
+    "native_bbox_min_mm": [
+      0.75,
+      -18.3,
+      428.19995
+    ]
+  },
+  "Neck_pedestal_and_servo_cradle.stl": {
+    "assembly_path": "/Neck pedestal and servo cradle",
+    "size_mm_x_y_z": [
+      56.0,
+      85.0,
+      68.0
+    ],
+    "native_bbox_min_mm": [
+      -22.5,
+      -66.0,
+      376.99995
+    ]
+  },
+  "Opposite_pivot_sleeve_6_ID_x_10_OD.stl": {
+    "assembly_path": "/Opposite pivot sleeve 6 ID x 10 OD",
+    "size_mm_x_y_z": [
+      10.0,
+      6.0,
+      10.0
+    ],
+    "native_bbox_min_mm": [
+      0.5,
+      10.0,
+      419.99995
+    ]
+  },
+  "Compact_swept_neck_and_head_saddle.stl": {
+    "assembly_path": "/Compact swept neck and head saddle",
+    "size_mm_x_y_z": [
+      44.0,
+      47.0,
+      78.0
+    ],
+    "native_bbox_min_mm": [
+      -28.5,
+      -26.0,
+      418.99995
+    ]
+  },
+  "Forward_travel_neck_cover.stl": {
+    "assembly_path": "/Forward travel neck cover",
+    "size_mm_x_y_z": [
+      102.0,
+      150.0,
+      73.0
+    ],
+    "native_bbox_min_mm": [
+      -45.5,
+      -77.5,
+      376.99995
+    ]
+  },
+  "MG996R_neck_yaw_mount_1_MG996R_yaw_servo.stl": {
+    "assembly_path": "/MG996R neck yaw mount:1/MG996R yaw servo",
+    "size_mm_x_y_z": [
+      54.0,
+      20.5,
+      44.6
+    ],
+    "native_bbox_min_mm": [
+      -29.8,
+      21.25,
+      77.0
+    ]
+  },
+  "MG996R_neck_yaw_mount_1_Yaw_servo_saddle_bracket.stl": {
+    "assembly_path": "/MG996R neck yaw mount:1/Yaw servo saddle bracket",
+    "size_mm_x_y_z": [
+      64.6,
+      46.0,
+      33.0
+    ],
+    "native_bbox_min_mm": [
+      -39.0,
+      8.5,
+      72.0
+    ]
+  },
+  "Rotating_binocular_head_1_Round_yaw_horn_adapter_-_verify_spline_insert.stl": {
+    "assembly_path": "/Rotating binocular head:1/Round yaw horn adapter - verify spline insert",
+    "size_mm_x_y_z": [
+      24.0,
+      24.0,
+      6.0
+    ],
+    "native_bbox_min_mm": [
+      -25.0,
+      19.5,
+      118.4
+    ]
+  },
+  "Rotating_binocular_head_1_Binocular_crossbeam.stl": {
+    "assembly_path": "/Rotating binocular head:1/Binocular crossbeam",
+    "size_mm_x_y_z": [
+      43.0,
+      84.0,
+      35.6
+    ],
+    "native_bbox_min_mm": [
+      -28.0,
+      -10.5,
+      124.4
+    ]
+  },
+  "Rotating_binocular_head_1_Left_brushed_eye_bezel.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left brushed eye bezel",
+    "size_mm_x_y_z": [
+      4.2,
+      65.06193,
+      64.6759
+    ],
+    "native_bbox_min_mm": [
+      -50.0,
+      36.98957,
+      125.1357
+    ]
+  },
+  "Rotating_binocular_head_1_Left_lens_rim.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left lens rim",
+    "size_mm_x_y_z": [
+      2.5,
+      41.6,
+      41.6
+    ],
+    "native_bbox_min_mm": [
+      -50.8,
+      47.7,
+      136.2
+    ]
+  },
+  "Rotating_binocular_head_1_Right_brushed_eye_bezel.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right brushed eye bezel",
+    "size_mm_x_y_z": [
+      4.2,
+      65.06193,
+      64.6759
+    ],
+    "native_bbox_min_mm": [
+      -50.0,
+      -39.0515,
+      125.1357
+    ]
+  },
+  "Rotating_binocular_head_1_Right_lens_rim.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right lens rim",
+    "size_mm_x_y_z": [
+      2.5,
+      41.6,
+      41.6
+    ],
+    "native_bbox_min_mm": [
+      -50.8,
+      -26.3,
+      136.2
+    ]
+  },
+  "Rotating_binocular_head_1_Left_service_parts_1_Left_inner_bearing_cap.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left service parts:1/Left inner bearing cap",
+    "size_mm_x_y_z": [
+      4.8,
+      4.0,
+      14.0
+    ],
+    "native_bbox_min_mm": [
+      -27.8,
+      42.5,
+      150.0
+    ]
+  },
+  "Rotating_binocular_head_1_Left_service_parts_1_Left_bearing_screw_-24_152.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left service parts:1/Left bearing screw -24 152",
+    "size_mm_x_y_z": [
+      9.6,
+      3.8,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -31.0,
+      42.6,
+      150.1
+    ]
+  },
+  "Rotating_binocular_head_1_Left_service_parts_1_Left_bearing_screw_-24_162.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left service parts:1/Left bearing screw -24 162",
+    "size_mm_x_y_z": [
+      9.6,
+      3.8,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -31.0,
+      42.6,
+      160.1
+    ]
+  },
+  "Rotating_binocular_head_1_Left_service_parts_1_Left_outer_bearing_cap.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left service parts:1/Left outer bearing cap",
+    "size_mm_x_y_z": [
+      4.8,
+      4.0,
+      14.0
+    ],
+    "native_bbox_min_mm": [
+      -27.8,
+      90.5,
+      150.0
+    ]
+  },
+  "Rotating_binocular_head_1_Left_service_parts_1_Left_bearing_screw_24_152.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left service parts:1/Left bearing screw 24 152",
+    "size_mm_x_y_z": [
+      9.6,
+      3.8,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -31.0,
+      90.6,
+      150.1
+    ]
+  },
+  "Rotating_binocular_head_1_Left_service_parts_1_Left_bearing_screw_24_162.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left service parts:1/Left bearing screw 24 162",
+    "size_mm_x_y_z": [
+      9.6,
+      3.8,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -31.0,
+      90.6,
+      160.1
+    ]
+  },
+  "Rotating_binocular_head_1_Left_cover_hardware_1_Left_M3_captive_cover_nut_1.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left cover hardware:1/Left M3 captive cover nut 1",
+    "size_mm_x_y_z": [
+      2.4,
+      6.35085,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      6.1,
+      45.32457,
+      173.25
+    ]
+  },
+  "Rotating_binocular_head_1_Left_cover_hardware_1_Left_M3_captive_cover_nut_2.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left cover hardware:1/Left M3 captive cover nut 2",
+    "size_mm_x_y_z": [
+      2.4,
+      6.35085,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      6.1,
+      91.32457,
+      153.25
+    ]
+  },
+  "Rotating_binocular_head_1_Left_cover_hardware_1_Left_M3_captive_cover_nut_3.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left cover hardware:1/Left M3 captive cover nut 3",
+    "size_mm_x_y_z": [
+      2.4,
+      6.35085,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      6.1,
+      79.32457,
+      132.25
+    ]
+  },
+  "Rotating_binocular_head_1_Left_cover_hardware_1_Left_M3_captive_cover_nut_4.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left cover hardware:1/Left M3 captive cover nut 4",
+    "size_mm_x_y_z": [
+      2.4,
+      6.35085,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      6.1,
+      47.32457,
+      137.25
+    ]
+  },
+  "Rotating_binocular_head_1_Left_cover_hardware_1_Left_M3x12_rear_screw_1.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left cover hardware:1/Left M3x12 rear screw 1",
+    "size_mm_x_y_z": [
+      15.0,
+      5.5,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      5.75,
+      45.75,
+      173.25
+    ]
+  },
+  "Rotating_binocular_head_1_Left_cover_hardware_1_Left_M3x12_rear_screw_2.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left cover hardware:1/Left M3x12 rear screw 2",
+    "size_mm_x_y_z": [
+      15.0,
+      5.5,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      5.75,
+      91.75,
+      153.25
+    ]
+  },
+  "Rotating_binocular_head_1_Left_cover_hardware_1_Left_M3x12_rear_screw_3.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left cover hardware:1/Left M3x12 rear screw 3",
+    "size_mm_x_y_z": [
+      15.0,
+      5.5,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      5.75,
+      79.75,
+      132.25
+    ]
+  },
+  "Rotating_binocular_head_1_Left_cover_hardware_1_Left_M3x12_rear_screw_4.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left cover hardware:1/Left M3x12 rear screw 4",
+    "size_mm_x_y_z": [
+      15.0,
+      5.5,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      5.75,
+      47.75,
+      137.25
+    ]
+  },
+  "Rotating_binocular_head_1_Left_fixed_1_Left_serviceable_eye_housing.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left fixed:1/Left serviceable eye housing",
+    "size_mm_x_y_z": [
+      60.0,
+      64.10981,
+      63.72943
+    ],
+    "native_bbox_min_mm": [
+      -46.0,
+      37.4507,
+      125.60201
+    ]
+  },
+  "Rotating_binocular_head_1_Left_fixed_1_Left_5mm_eye_axle.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left fixed:1/Left 5mm eye axle",
+    "size_mm_x_y_z": [
+      5.0,
+      55.0,
+      5.0
+    ],
+    "native_bbox_min_mm": [
+      -30.5,
+      41.5,
+      154.5
+    ]
+  },
+  "Rotating_binocular_head_1_Left_fixed_1_Left_MG90S_nominal_servo_envelope.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left fixed:1/Left MG90S nominal servo envelope",
+    "size_mm_x_y_z": [
+      12.4,
+      32.5,
+      32.1
+    ],
+    "native_bbox_min_mm": [
+      -8.2,
+      53.8,
+      135.65
+    ]
+  },
+  "Rotating_binocular_head_1_Left_fixed_1_Left_removable_MG90S_carrier.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left fixed:1/Left removable MG90S carrier",
+    "size_mm_x_y_z": [
+      26.25,
+      55.53798,
+      55.21114
+    ],
+    "native_bbox_min_mm": [
+      -10.5,
+      41.60085,
+      129.79877
+    ]
+  },
+  "Rotating_binocular_head_1_Left_fixed_1_Left_servo_mounting_screw_137.65.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left fixed:1/Left servo mounting screw 137.65",
+    "size_mm_x_y_z": [
+      3.8,
+      8.5,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -3.9,
+      67.8,
+      135.75
+    ]
+  },
+  "Rotating_binocular_head_1_Left_fixed_1_Left_servo_mounting_screw_165.75.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left fixed:1/Left servo mounting screw 165.75",
+    "size_mm_x_y_z": [
+      3.8,
+      8.5,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -3.9,
+      67.8,
+      163.85
+    ]
+  },
+  "Rotating_binocular_head_1_Left_rear_cover_1_Left_removable_rear_cover.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left rear cover:1/Left removable rear cover",
+    "size_mm_x_y_z": [
+      9.95,
+      54.93431,
+      53.94917
+    ],
+    "native_bbox_min_mm": [
+      8.8,
+      42.21569,
+      130.42051
+    ]
+  },
+  "Rotating_binocular_head_1_Left_eye_rocker_1_Left_eyeball_with_10mm_crank.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left eye rocker:1/Left eyeball with 10mm crank",
+    "size_mm_x_y_z": [
+      24.0,
+      40.0,
+      38.0
+    ],
+    "native_bbox_min_mm": [
+      -47.0,
+      48.5,
+      138.0
+    ]
+  },
+  "Rotating_binocular_head_1_Left_eye_rocker_1_Left_link_pin_-28.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left eye rocker:1/Left link pin -28",
+    "size_mm_x_y_z": [
+      3.8,
+      7.5,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -29.9,
+      84.0,
+      165.1
+    ]
+  },
+  "Rotating_binocular_head_1_Left_eye_rocker_1_Left_link_thrust_washer_-28_19.1.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left eye rocker:1/Left link thrust washer -28 19.1",
+    "size_mm_x_y_z": [
+      4.0,
+      0.3,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -30.0,
+      87.6,
+      165.0
+    ]
+  },
+  "Rotating_binocular_head_1_Left_eye_rocker_1_Left_link_thrust_washer_-28_21.5.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left eye rocker:1/Left link thrust washer -28 21.5",
+    "size_mm_x_y_z": [
+      4.0,
+      0.3,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -30.0,
+      90.0,
+      165.0
+    ]
+  },
+  "Rotating_binocular_head_1_Left_eye_rocker_1_Left_white_iris_ring.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left eye rocker:1/Left white iris ring",
+    "size_mm_x_y_z": [
+      2.08685,
+      24.0,
+      24.0
+    ],
+    "native_bbox_min_mm": [
+      -44.81777,
+      56.5,
+      145.0
+    ]
+  },
+  "Rotating_binocular_head_1_Left_eye_rocker_1_Left_white_primary_catchlight.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left eye rocker:1/Left white primary catchlight",
+    "size_mm_x_y_z": [
+      2.24635,
+      4.3,
+      4.3
+    ],
+    "native_bbox_min_mm": [
+      -47.43099,
+      70.25,
+      159.35
+    ]
+  },
+  "Rotating_binocular_head_1_Left_eye_rocker_1_Left_white_secondary_catchlight.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left eye rocker:1/Left white secondary catchlight",
+    "size_mm_x_y_z": [
+      1.46828,
+      1.82,
+      1.82
+    ],
+    "native_bbox_min_mm": [
+      -47.06357,
+      67.94,
+      162.34
+    ]
+  },
+  "Rotating_binocular_head_1_Left_servo_horn_1_Left_commercial_10mm_servo_horn.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left servo horn:1/Left commercial 10mm servo horn",
+    "size_mm_x_y_z": [
+      7.6,
+      5.1,
+      17.1
+    ],
+    "native_bbox_min_mm": [
+      -5.8,
+      82.5,
+      153.2
+    ]
+  },
+  "Rotating_binocular_head_1_Left_servo_horn_1_Left_link_pin_-2.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left servo horn:1/Left link pin -2",
+    "size_mm_x_y_z": [
+      3.8,
+      7.5,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -3.9,
+      84.0,
+      165.1
+    ]
+  },
+  "Rotating_binocular_head_1_Left_servo_horn_1_Left_link_thrust_washer_-2_19.1.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left servo horn:1/Left link thrust washer -2 19.1",
+    "size_mm_x_y_z": [
+      4.0,
+      0.3,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -4.0,
+      87.6,
+      165.0
+    ]
+  },
+  "Rotating_binocular_head_1_Left_servo_horn_1_Left_link_thrust_washer_-2_21.5.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left servo horn:1/Left link thrust washer -2 21.5",
+    "size_mm_x_y_z": [
+      4.0,
+      0.3,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -4.0,
+      90.0,
+      165.0
+    ]
+  },
+  "Rotating_binocular_head_1_Left_pushrod_1_Left_26mm_eye_pushrod.stl": {
+    "assembly_path": "/Rotating binocular head:1/Left pushrod:1/Left 26mm eye pushrod",
+    "size_mm_x_y_z": [
+      31.4,
+      2.0,
+      5.4
+    ],
+    "native_bbox_min_mm": [
+      -30.7,
+      88.0,
+      164.3
+    ]
+  },
+  "Rotating_binocular_head_1_Right_service_parts_1_Right_inner_bearing_cap.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right service parts:1/Right inner bearing cap",
+    "size_mm_x_y_z": [
+      4.8,
+      4.0,
+      14.0
+    ],
+    "native_bbox_min_mm": [
+      -27.8,
+      16.5,
+      150.0
+    ]
+  },
+  "Rotating_binocular_head_1_Right_service_parts_1_Right_bearing_screw_-24_152.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right service parts:1/Right bearing screw -24 152",
+    "size_mm_x_y_z": [
+      9.6,
+      3.8,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -31.0,
+      16.6,
+      150.1
+    ]
+  },
+  "Rotating_binocular_head_1_Right_service_parts_1_Right_bearing_screw_-24_162.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right service parts:1/Right bearing screw -24 162",
+    "size_mm_x_y_z": [
+      9.6,
+      3.8,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -31.0,
+      16.6,
+      160.1
+    ]
+  },
+  "Rotating_binocular_head_1_Right_service_parts_1_Right_outer_bearing_cap.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right service parts:1/Right outer bearing cap",
+    "size_mm_x_y_z": [
+      4.8,
+      4.0,
+      14.0
+    ],
+    "native_bbox_min_mm": [
+      -27.8,
+      -31.5,
+      150.0
+    ]
+  },
+  "Rotating_binocular_head_1_Right_service_parts_1_Right_bearing_screw_24_152.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right service parts:1/Right bearing screw 24 152",
+    "size_mm_x_y_z": [
+      9.6,
+      3.8,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -31.0,
+      -31.4,
+      150.1
+    ]
+  },
+  "Rotating_binocular_head_1_Right_service_parts_1_Right_bearing_screw_24_162.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right service parts:1/Right bearing screw 24 162",
+    "size_mm_x_y_z": [
+      9.6,
+      3.8,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -31.0,
+      -31.4,
+      160.1
+    ]
+  },
+  "Rotating_binocular_head_1_Right_cover_hardware_1_Right_M3_captive_cover_nut_1.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right cover hardware:1/Right M3 captive cover nut 1",
+    "size_mm_x_y_z": [
+      2.4,
+      6.35085,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      6.1,
+      11.32457,
+      173.25
+    ]
+  },
+  "Rotating_binocular_head_1_Right_cover_hardware_1_Right_M3_captive_cover_nut_2.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right cover hardware:1/Right M3 captive cover nut 2",
+    "size_mm_x_y_z": [
+      2.4,
+      6.35085,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      6.1,
+      -34.67543,
+      153.25
+    ]
+  },
+  "Rotating_binocular_head_1_Right_cover_hardware_1_Right_M3_captive_cover_nut_3.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right cover hardware:1/Right M3 captive cover nut 3",
+    "size_mm_x_y_z": [
+      2.4,
+      6.35085,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      6.1,
+      -22.67543,
+      132.25
+    ]
+  },
+  "Rotating_binocular_head_1_Right_cover_hardware_1_Right_M3_captive_cover_nut_4.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right cover hardware:1/Right M3 captive cover nut 4",
+    "size_mm_x_y_z": [
+      2.4,
+      6.35085,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      6.1,
+      9.32457,
+      137.25
+    ]
+  },
+  "Rotating_binocular_head_1_Right_cover_hardware_1_Right_M3x12_rear_screw_1.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right cover hardware:1/Right M3x12 rear screw 1",
+    "size_mm_x_y_z": [
+      15.0,
+      5.5,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      5.75,
+      11.75,
+      173.25
+    ]
+  },
+  "Rotating_binocular_head_1_Right_cover_hardware_1_Right_M3x12_rear_screw_2.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right cover hardware:1/Right M3x12 rear screw 2",
+    "size_mm_x_y_z": [
+      15.0,
+      5.5,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      5.75,
+      -34.25,
+      153.25
+    ]
+  },
+  "Rotating_binocular_head_1_Right_cover_hardware_1_Right_M3x12_rear_screw_3.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right cover hardware:1/Right M3x12 rear screw 3",
+    "size_mm_x_y_z": [
+      15.0,
+      5.5,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      5.75,
+      -22.25,
+      132.25
+    ]
+  },
+  "Rotating_binocular_head_1_Right_cover_hardware_1_Right_M3x12_rear_screw_4.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right cover hardware:1/Right M3x12 rear screw 4",
+    "size_mm_x_y_z": [
+      15.0,
+      5.5,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      5.75,
+      9.75,
+      137.25
+    ]
+  },
+  "Rotating_binocular_head_1_Right_fixed_1_Right_serviceable_eye_housing.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right fixed:1/Right serviceable eye housing",
+    "size_mm_x_y_z": [
+      60.0,
+      64.10981,
+      63.72943
+    ],
+    "native_bbox_min_mm": [
+      -46.0,
+      -38.5605,
+      125.60201
+    ]
+  },
+  "Rotating_binocular_head_1_Right_fixed_1_Right_5mm_eye_axle.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right fixed:1/Right 5mm eye axle",
+    "size_mm_x_y_z": [
+      5.0,
+      55.0,
+      5.0
+    ],
+    "native_bbox_min_mm": [
+      -30.5,
+      -33.5,
+      154.5
+    ]
+  },
+  "Rotating_binocular_head_1_Right_fixed_1_Right_MG90S_nominal_servo_envelope.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right fixed:1/Right MG90S nominal servo envelope",
+    "size_mm_x_y_z": [
+      12.4,
+      32.5,
+      32.1
+    ],
+    "native_bbox_min_mm": [
+      -8.2,
+      -23.3,
+      135.65
+    ]
+  },
+  "Rotating_binocular_head_1_Right_fixed_1_Right_removable_MG90S_carrier.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right fixed:1/Right removable MG90S carrier",
+    "size_mm_x_y_z": [
+      26.25,
+      55.53798,
+      55.21114
+    ],
+    "native_bbox_min_mm": [
+      -10.5,
+      -34.13883,
+      129.79877
+    ]
+  },
+  "Rotating_binocular_head_1_Right_fixed_1_Right_servo_mounting_screw_137.65.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right fixed:1/Right servo mounting screw 137.65",
+    "size_mm_x_y_z": [
+      3.8,
+      8.5,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -3.9,
+      -13.3,
+      135.75
+    ]
+  },
+  "Rotating_binocular_head_1_Right_fixed_1_Right_servo_mounting_screw_165.75.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right fixed:1/Right servo mounting screw 165.75",
+    "size_mm_x_y_z": [
+      3.8,
+      8.5,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -3.9,
+      -13.3,
+      163.85
+    ]
+  },
+  "Rotating_binocular_head_1_Right_rear_cover_1_Right_removable_rear_cover.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right rear cover:1/Right removable rear cover",
+    "size_mm_x_y_z": [
+      9.95,
+      54.93431,
+      53.94917
+    ],
+    "native_bbox_min_mm": [
+      8.8,
+      -34.15,
+      130.42051
+    ]
+  },
+  "Rotating_binocular_head_1_Right_eye_rocker_1_Right_eyeball_with_10mm_crank.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right eye rocker:1/Right eyeball with 10mm crank",
+    "size_mm_x_y_z": [
+      24.0,
+      40.0,
+      38.0
+    ],
+    "native_bbox_min_mm": [
+      -47.0,
+      -25.5,
+      138.0
+    ]
+  },
+  "Rotating_binocular_head_1_Right_eye_rocker_1_Right_link_pin_-28.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right eye rocker:1/Right link pin -28",
+    "size_mm_x_y_z": [
+      3.8,
+      7.5,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -29.9,
+      -28.5,
+      165.1
+    ]
+  },
+  "Rotating_binocular_head_1_Right_eye_rocker_1_Right_link_thrust_washer_-28_19.1.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right eye rocker:1/Right link thrust washer -28 19.1",
+    "size_mm_x_y_z": [
+      4.0,
+      0.3,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -30.0,
+      -24.9,
+      165.0
+    ]
+  },
+  "Rotating_binocular_head_1_Right_eye_rocker_1_Right_link_thrust_washer_-28_21.5.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right eye rocker:1/Right link thrust washer -28 21.5",
+    "size_mm_x_y_z": [
+      4.0,
+      0.3,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -30.0,
+      -27.3,
+      165.0
+    ]
+  },
+  "Rotating_binocular_head_1_Right_eye_rocker_1_Right_white_iris_ring.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right eye rocker:1/Right white iris ring",
+    "size_mm_x_y_z": [
+      2.08685,
+      24.0,
+      24.0
+    ],
+    "native_bbox_min_mm": [
+      -44.81777,
+      -17.5,
+      145.0
+    ]
+  },
+  "Rotating_binocular_head_1_Right_eye_rocker_1_Right_white_primary_catchlight.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right eye rocker:1/Right white primary catchlight",
+    "size_mm_x_y_z": [
+      2.24635,
+      4.3,
+      4.3
+    ],
+    "native_bbox_min_mm": [
+      -47.43099,
+      -3.75,
+      159.35
+    ]
+  },
+  "Rotating_binocular_head_1_Right_eye_rocker_1_Right_white_secondary_catchlight.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right eye rocker:1/Right white secondary catchlight",
+    "size_mm_x_y_z": [
+      1.46828,
+      1.82,
+      1.82
+    ],
+    "native_bbox_min_mm": [
+      -47.06357,
+      -6.06,
+      162.34
+    ]
+  },
+  "Rotating_binocular_head_1_Right_servo_horn_1_Right_commercial_10mm_servo_horn.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right servo horn:1/Right commercial 10mm servo horn",
+    "size_mm_x_y_z": [
+      7.6,
+      5.1,
+      17.1
+    ],
+    "native_bbox_min_mm": [
+      -5.8,
+      -24.6,
+      153.2
+    ]
+  },
+  "Rotating_binocular_head_1_Right_servo_horn_1_Right_link_pin_-2.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right servo horn:1/Right link pin -2",
+    "size_mm_x_y_z": [
+      3.8,
+      7.5,
+      3.8
+    ],
+    "native_bbox_min_mm": [
+      -3.9,
+      -28.5,
+      165.1
+    ]
+  },
+  "Rotating_binocular_head_1_Right_servo_horn_1_Right_link_thrust_washer_-2_19.1.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right servo horn:1/Right link thrust washer -2 19.1",
+    "size_mm_x_y_z": [
+      4.0,
+      0.3,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -4.0,
+      -24.9,
+      165.0
+    ]
+  },
+  "Rotating_binocular_head_1_Right_servo_horn_1_Right_link_thrust_washer_-2_21.5.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right servo horn:1/Right link thrust washer -2 21.5",
+    "size_mm_x_y_z": [
+      4.0,
+      0.3,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -4.0,
+      -27.3,
+      165.0
+    ]
+  },
+  "Rotating_binocular_head_1_Right_pushrod_1_Right_26mm_eye_pushrod.stl": {
+    "assembly_path": "/Rotating binocular head:1/Right pushrod:1/Right 26mm eye pushrod",
+    "size_mm_x_y_z": [
+      31.4,
+      2.0,
+      5.4
+    ],
+    "native_bbox_min_mm": [
+      -30.7,
+      -27.0,
+      164.3
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_four_lug_shoulder_chassis_and_bearing_pedestal.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left four lug shoulder chassis and bearing pedestal",
+    "size_mm_x_y_z": [
+      62.8,
+      68.4,
+      84.8
+    ],
+    "native_bbox_min_mm": [
+      -46.8,
+      108.9087,
+      271.0
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_internal_shoulder_spreader.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left internal shoulder spreader",
+    "size_mm_x_y_z": [
+      54.0,
+      3.4,
+      84.0
+    ],
+    "native_bbox_min_mm": [
+      -47.0,
+      101.5087,
+      272.0
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_M3x18_bolt_0.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder M3x18 bolt 0",
+    "size_mm_x_y_z": [
+      5.5,
+      21.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -42.75,
+      99.3087,
+      276.25
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_M3_nut_0.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder M3 nut 0",
+    "size_mm_x_y_z": [
+      6.35085,
+      2.4,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -43.17543,
+      101.6087,
+      276.25
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_M3x18_bolt_1.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder M3x18 bolt 1",
+    "size_mm_x_y_z": [
+      5.5,
+      21.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -42.75,
+      99.3087,
+      346.25
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_M3_nut_1.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder M3 nut 1",
+    "size_mm_x_y_z": [
+      6.35085,
+      2.4,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -43.17543,
+      101.6087,
+      346.25
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_M3x18_bolt_2.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder M3x18 bolt 2",
+    "size_mm_x_y_z": [
+      5.5,
+      21.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -2.75,
+      99.3087,
+      276.25
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_M3_nut_2.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder M3 nut 2",
+    "size_mm_x_y_z": [
+      6.35085,
+      2.4,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -3.17543,
+      101.6087,
+      276.25
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_M3x18_bolt_3.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder M3x18 bolt 3",
+    "size_mm_x_y_z": [
+      5.5,
+      21.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -2.75,
+      99.3087,
+      346.25
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_M3_nut_3.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder M3 nut 3",
+    "size_mm_x_y_z": [
+      6.35085,
+      2.4,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -3.17543,
+      101.6087,
+      346.25
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_ear_screw_-5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder ear screw (-5, -34.75)",
+    "size_mm_x_y_z": [
+      5.5,
+      12.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -27.75,
+      136.9087,
+      276.5
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_ear_screw_-5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder ear screw (-5, 14.75)",
+    "size_mm_x_y_z": [
+      5.5,
+      12.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -27.75,
+      136.9087,
+      326.0
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_ear_screw_5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder ear screw (5, -34.75)",
+    "size_mm_x_y_z": [
+      5.5,
+      12.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -17.75,
+      136.9087,
+      276.5
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_shoulder_ear_screw_5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left shoulder ear screw (5, 14.75)",
+    "size_mm_x_y_z": [
+      5.5,
+      12.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -17.75,
+      136.9087,
+      326.0
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_DS3240_40kg_class_shoulder_servo_envelope.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left DS3240 40kg class shoulder servo envelope",
+    "size_mm_x_y_z": [
+      20.0,
+      43.0,
+      54.5
+    ],
+    "native_bbox_min_mm": [
+      -30.0,
+      117.6087,
+      276.75
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_pod_face_M2.5_socket_1.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left pod face M2.5 socket 1",
+    "size_mm_x_y_z": [
+      4.3,
+      9.6,
+      4.3
+    ],
+    "native_bbox_min_mm": [
+      -43.15,
+      149.0087,
+      308.85
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_pod_face_M2.5_socket_2.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left pod face M2.5 socket 2",
+    "size_mm_x_y_z": [
+      4.3,
+      9.6,
+      4.3
+    ],
+    "native_bbox_min_mm": [
+      -22.15,
+      149.0087,
+      332.85
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_pod_face_M2.5_socket_3.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left pod face M2.5 socket 3",
+    "size_mm_x_y_z": [
+      4.3,
+      9.6,
+      4.3
+    ],
+    "native_bbox_min_mm": [
+      -4.15,
+      149.0087,
+      299.85
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_tapered_actuator_nacelle_with_three_cooling_louvers.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left tapered actuator nacelle with three cooling louvers",
+    "size_mm_x_y_z": [
+      53.59981,
+      40.8,
+      74.0
+    ],
+    "native_bbox_min_mm": [
+      -48.5,
+      117.9087,
+      268.5
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_stepped_shoulder_register.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left stepped shoulder register",
+    "size_mm_x_y_z": [
+      38.2,
+      5.75,
+      38.2
+    ],
+    "native_bbox_min_mm": [
+      -39.1,
+      156.4087,
+      294.9
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_journal_fork_socket_screw_-9.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left journal fork socket screw -9",
+    "size_mm_x_y_z": [
+      5.3,
+      16.65,
+      5.3
+    ],
+    "native_bbox_min_mm": [
+      5.35,
+      168.3087,
+      302.35
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_journal_fork_socket_screw_9.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left journal fork socket screw 9",
+    "size_mm_x_y_z": [
+      5.3,
+      16.65,
+      5.3
+    ],
+    "native_bbox_min_mm": [
+      5.35,
+      168.3087,
+      320.35
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_bearing_retainer_M2.5_socket_1.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left bearing retainer M2.5 socket 1",
+    "size_mm_x_y_z": [
+      4.0,
+      8.55,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -11.18127,
+      177.7587,
+      322.81873
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_bearing_retainer_M2.5_socket_2.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left bearing retainer M2.5 socket 2",
+    "size_mm_x_y_z": [
+      4.0,
+      8.55,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -32.81873,
+      177.7587,
+      322.81873
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_bearing_retainer_M2.5_socket_3.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left bearing retainer M2.5 socket 3",
+    "size_mm_x_y_z": [
+      4.0,
+      8.55,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -32.81873,
+      177.7587,
+      301.18127
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_bearing_retainer_M2.5_socket_4.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left bearing retainer M2.5 socket 4",
+    "size_mm_x_y_z": [
+      4.0,
+      8.55,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -11.18127,
+      177.7587,
+      301.18127
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_outboard_journal_fork.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left outboard journal fork",
+    "size_mm_x_y_z": [
+      54.0,
+      5.0,
+      43.0
+    ],
+    "native_bbox_min_mm": [
+      -41.5,
+      177.3087,
+      292.5
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_machined_annular_bearing_retainer.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left machined annular bearing retainer",
+    "size_mm_x_y_z": [
+      38.6,
+      2.45,
+      38.6
+    ],
+    "native_bbox_min_mm": [
+      -39.3,
+      182.3087,
+      294.7
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_688_bearing_outer_race.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left 688 bearing outer race",
+    "size_mm_x_y_z": [
+      16.0,
+      5.0,
+      16.0
+    ],
+    "native_bbox_min_mm": [
+      -28.0,
+      177.3087,
+      306.0
+    ]
+  },
+  "Articulated_arms_1_Left_fixed_1_1_Left_688_bearing_shield.stl": {
+    "assembly_path": "/Articulated arms:1/Left fixed (1):1/Left 688 bearing shield",
+    "size_mm_x_y_z": [
+      13.3,
+      4.3,
+      13.3
+    ],
+    "native_bbox_min_mm": [
+      -26.65,
+      177.9087,
+      307.35
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_commercial_metal_shoulder_horn_reference.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left commercial metal shoulder horn reference",
+    "size_mm_x_y_z": [
+      28.0,
+      4.8,
+      28.0
+    ],
+    "native_bbox_min_mm": [
+      -34.0,
+      157.9087,
+      300.0
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_shoulder_horn_bolt_9_0.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left shoulder horn bolt (9, 0)",
+    "size_mm_x_y_z": [
+      5.4,
+      12.5,
+      5.4
+    ],
+    "native_bbox_min_mm": [
+      -13.7,
+      159.7087,
+      311.3
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_shoulder_horn_bolt_-9_0.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left shoulder horn bolt (-9, 0)",
+    "size_mm_x_y_z": [
+      5.4,
+      12.5,
+      5.4
+    ],
+    "native_bbox_min_mm": [
+      -31.7,
+      159.7087,
+      311.3
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_shoulder_horn_bolt_0_9.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left shoulder horn bolt (0, 9)",
+    "size_mm_x_y_z": [
+      5.4,
+      12.5,
+      5.4
+    ],
+    "native_bbox_min_mm": [
+      -22.7,
+      159.7087,
+      320.3
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_shoulder_horn_bolt_0_-9.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left shoulder horn bolt (0, -9)",
+    "size_mm_x_y_z": [
+      5.4,
+      12.5,
+      5.4
+    ],
+    "native_bbox_min_mm": [
+      -22.7,
+      159.7087,
+      302.3
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_forked_shoulder_link_and_output_journal.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left forked shoulder link and output journal",
+    "size_mm_x_y_z": [
+      46.0,
+      20.2,
+      83.0
+    ],
+    "native_bbox_min_mm": [
+      -39.0,
+      162.7087,
+      250.0
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_upper_armour_screw_-20.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left upper armour screw -20",
+    "size_mm_x_y_z": [
+      4.5,
+      9.7,
+      4.5
+    ],
+    "native_bbox_min_mm": [
+      -15.25,
+      166.0087,
+      291.75
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_upper_armour_screw_-30.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left upper armour screw -30",
+    "size_mm_x_y_z": [
+      4.5,
+      9.7,
+      4.5
+    ],
+    "native_bbox_min_mm": [
+      -10.25,
+      166.0087,
+      281.75
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_swept_shoulder_link_armour.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left swept shoulder link armour",
+    "size_mm_x_y_z": [
+      27.8,
+      4.4,
+      16.0
+    ],
+    "native_bbox_min_mm": [
+      -25.8,
+      172.3087,
+      281.2
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_elbow_friction_disc_1.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left elbow friction disc 1",
+    "size_mm_x_y_z": [
+      17.8,
+      0.6,
+      17.8
+    ],
+    "native_bbox_min_mm": [
+      -11.9,
+      166.3087,
+      251.1
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_elbow_friction_disc_2.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left elbow friction disc 2",
+    "size_mm_x_y_z": [
+      17.8,
+      0.6,
+      17.8
+    ],
+    "native_bbox_min_mm": [
+      -11.9,
+      173.7087,
+      251.1
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_elbow_thrust_washer_1.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left elbow thrust washer 1",
+    "size_mm_x_y_z": [
+      18.0,
+      1.2,
+      18.0
+    ],
+    "native_bbox_min_mm": [
+      -12.0,
+      177.9087,
+      251.0
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_elbow_thrust_washer_2.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left elbow thrust washer 2",
+    "size_mm_x_y_z": [
+      12.8,
+      0.9,
+      12.8
+    ],
+    "native_bbox_min_mm": [
+      -9.4,
+      179.1087,
+      253.6
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_elbow_M5x20_socket_clamp_bolt.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left elbow M5x20 socket clamp bolt",
+    "size_mm_x_y_z": [
+      8.5,
+      25.0,
+      8.5
+    ],
+    "native_bbox_min_mm": [
+      -7.25,
+      160.0087,
+      255.75
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_elbow_captive_M5_hex_nut.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left elbow captive M5 hex nut",
+    "size_mm_x_y_z": [
+      9.2376,
+      4.2,
+      8.0
+    ],
+    "native_bbox_min_mm": [
+      -7.6188,
+      161.6087,
+      256.0
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_688_bearing_inner_race.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left 688 bearing inner race",
+    "size_mm_x_y_z": [
+      10.5,
+      5.0,
+      10.5
+    ],
+    "native_bbox_min_mm": [
+      -25.25,
+      177.3087,
+      308.75
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_rotating_indexed_shaft_cap.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left rotating indexed shaft cap",
+    "size_mm_x_y_z": [
+      23.1,
+      2.93,
+      23.1
+    ],
+    "native_bbox_min_mm": [
+      -31.55,
+      182.9087,
+      302.45
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_shaft_cap_painted_index.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left shaft cap painted index",
+    "size_mm_x_y_z": [
+      4.85,
+      0.56,
+      1.4
+    ],
+    "native_bbox_min_mm": [
+      -13.5,
+      185.2587,
+      313.3
+    ]
+  },
+  "Articulated_arms_1_Left_lift_1_Left_journal_locking_socket_screw.stl": {
+    "assembly_path": "/Articulated arms:1/Left lift:1/Left journal locking socket screw",
+    "size_mm_x_y_z": [
+      5.5,
+      11.5,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -22.75,
+      176.8387,
+      311.25
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_forearm_fairing_screw_-71.5.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left forearm fairing screw -71.5",
+    "size_mm_x_y_z": [
+      4.5,
+      9.6,
+      4.5
+    ],
+    "native_bbox_min_mm": [
+      4.75,
+      168.8087,
+      240.25
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_forearm_fairing_screw_-84.0.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left forearm fairing screw -84.0",
+    "size_mm_x_y_z": [
+      4.5,
+      9.6,
+      4.5
+    ],
+    "native_bbox_min_mm": [
+      -3.45,
+      168.8087,
+      227.75
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_tapered_forearm_spar_and_bolted_wrist_saddle.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left tapered forearm spar and bolted wrist saddle",
+    "size_mm_x_y_z": [
+      31.44971,
+      16.8,
+      62.63151
+    ],
+    "native_bbox_min_mm": [
+      -20.14971,
+      163.4087,
+      206.76849
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_vented_forearm_armour.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left vented forearm armour",
+    "size_mm_x_y_z": [
+      24.54988,
+      6.0,
+      26.0
+    ],
+    "native_bbox_min_mm": [
+      -11.74988,
+      174.5087,
+      223.0
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_palm_with_three_slotted_wrap_fingers.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left palm with three slotted wrap fingers",
+    "size_mm_x_y_z": [
+      116.46823,
+      87.5,
+      81.64132
+    ],
+    "native_bbox_min_mm": [
+      -126.91671,
+      139.4087,
+      175.98002
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_index_replaceable_TPU_can_pad.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left index replaceable TPU can pad",
+    "size_mm_x_y_z": [
+      20.11381,
+      25.62364,
+      36.26272
+    ],
+    "native_bbox_min_mm": [
+      -71.84704,
+      145.41411,
+      179.34313
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_middle_replaceable_TPU_can_pad.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left middle replaceable TPU can pad",
+    "size_mm_x_y_z": [
+      20.11381,
+      25.62364,
+      36.26272
+    ],
+    "native_bbox_min_mm": [
+      -98.15844,
+      145.41411,
+      188.91969
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_ring_replaceable_TPU_can_pad.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left ring replaceable TPU can pad",
+    "size_mm_x_y_z": [
+      20.11381,
+      25.62364,
+      36.26272
+    ],
+    "native_bbox_min_mm": [
+      -124.46983,
+      145.41411,
+      198.49625
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_four_screw_palm_service_lid.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left four screw palm service lid",
+    "size_mm_x_y_z": [
+      14.82364,
+      46.0,
+      33.11242
+    ],
+    "native_bbox_min_mm": [
+      -21.59834,
+      180.9087,
+      204.4161
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_palm_lid_M2.5_screw_-13_-22.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left palm lid M2.5 screw (-13, -22)",
+    "size_mm_x_y_z": [
+      12.94323,
+      4.6,
+      7.56418
+    ],
+    "native_bbox_min_mm": [
+      -26.84265,
+      184.6087,
+      205.15852
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_palm_lid_M2.5_screw_-13_10.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left palm lid M2.5 screw (-13, 10)",
+    "size_mm_x_y_z": [
+      12.94323,
+      4.6,
+      7.56418
+    ],
+    "native_bbox_min_mm": [
+      -26.84265,
+      216.6087,
+      205.15852
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_palm_lid_M2.5_screw_13_-22.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left palm lid M2.5 screw (13, -22)",
+    "size_mm_x_y_z": [
+      12.94323,
+      4.6,
+      7.56418
+    ],
+    "native_bbox_min_mm": [
+      -17.95013,
+      184.6087,
+      229.59053
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_palm_lid_M2.5_screw_13_10.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left palm lid M2.5 screw (13, 10)",
+    "size_mm_x_y_z": [
+      12.94323,
+      4.6,
+      7.56418
+    ],
+    "native_bbox_min_mm": [
+      -17.95013,
+      216.6087,
+      229.59053
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_MG996R_M3x10_ear_screw_-5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left MG996R M3x10 ear screw (-5, -34.75)",
+    "size_mm_x_y_z": [
+      13.0118,
+      5.5,
+      8.20054
+    ],
+    "native_bbox_min_mm": [
+      -58.46556,
+      171.4087,
+      225.80895
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_MG996R_captive_M3_nut_-5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left MG996R captive M3 nut (-5, -34.75)",
+    "size_mm_x_y_z": [
+      4.42738,
+      5.5,
+      6.7887
+    ],
+    "native_bbox_min_mm": [
+      -50.67066,
+      171.4087,
+      224.73049
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_MG996R_M3x10_ear_screw_-5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left MG996R M3x10 ear screw (-5, 14.75)",
+    "size_mm_x_y_z": [
+      13.0118,
+      5.5,
+      8.20054
+    ],
+    "native_bbox_min_mm": [
+      -58.46556,
+      220.9087,
+      225.80895
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_MG996R_captive_M3_nut_-5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left MG996R captive M3 nut (-5, 14.75)",
+    "size_mm_x_y_z": [
+      4.42738,
+      5.5,
+      6.7887
+    ],
+    "native_bbox_min_mm": [
+      -50.67066,
+      220.9087,
+      224.73049
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_MG996R_M3x10_ear_screw_5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left MG996R M3x10 ear screw (5, -34.75)",
+    "size_mm_x_y_z": [
+      13.0118,
+      5.5,
+      8.20054
+    ],
+    "native_bbox_min_mm": [
+      -55.04536,
+      171.4087,
+      235.20587
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_MG996R_captive_M3_nut_5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left MG996R captive M3 nut (5, -34.75)",
+    "size_mm_x_y_z": [
+      4.42738,
+      5.5,
+      6.7887
+    ],
+    "native_bbox_min_mm": [
+      -47.25046,
+      171.4087,
+      234.12742
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_MG996R_M3x10_ear_screw_5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left MG996R M3x10 ear screw (5, 14.75)",
+    "size_mm_x_y_z": [
+      13.0118,
+      5.5,
+      8.20054
+    ],
+    "native_bbox_min_mm": [
+      -55.04536,
+      220.9087,
+      235.20587
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_MG996R_captive_M3_nut_5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left MG996R captive M3 nut (5, 14.75)",
+    "size_mm_x_y_z": [
+      4.42738,
+      5.5,
+      6.7887
+    ],
+    "native_bbox_min_mm": [
+      -47.25046,
+      220.9087,
+      234.12742
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_TowerPro_MG996R_11kgcm_servo_envelope_40.7x19.7x42.9mm.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left TowerPro MG996R 11kgcm servo envelope 40.7x19.7x42.9mm",
+    "size_mm_x_y_z": [
+      44.69067,
+      54.5,
+      31.16669
+    ],
+    "native_bbox_min_mm": [
+      -63.77759,
+      171.6587,
+      214.72611
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_wrist_palm_M3x20_screw_-8.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left wrist palm M3x20 screw -8",
+    "size_mm_x_y_z": [
+      23.06652,
+      5.5,
+      11.86016
+    ],
+    "native_bbox_min_mm": [
+      -32.18888,
+      172.1587,
+      208.37386
+    ]
+  },
+  "Articulated_arms_1_Left_elbow_1_Left_wrist_palm_M3x20_screw_8.stl": {
+    "assembly_path": "/Articulated arms:1/Left elbow:1/Left wrist palm M3x20 screw 8",
+    "size_mm_x_y_z": [
+      23.06652,
+      5.5,
+      11.86016
+    ],
+    "native_bbox_min_mm": [
+      -26.71656,
+      172.1587,
+      223.40894
+    ]
+  },
+  "Articulated_arms_1_Left_thumb_1_Left_commercial_25T_thumb_horn_reference.stl": {
+    "assembly_path": "/Articulated arms:1/Left thumb:1/Left commercial 25T thumb horn reference",
+    "size_mm_x_y_z": [
+      12.65129,
+      26.0,
+      25.80009
+    ],
+    "native_bbox_min_mm": [
+      -70.03397,
+      195.9087,
+      226.09672
+    ]
+  },
+  "Articulated_arms_1_Left_thumb_1_Left_rounded_servo-driven_thumb.stl": {
+    "assembly_path": "/Articulated arms:1/Left thumb:1/Left rounded servo-driven thumb",
+    "size_mm_x_y_z": [
+      74.10803,
+      39.6,
+      66.84997
+    ],
+    "native_bbox_min_mm": [
+      -135.07847,
+      186.8087,
+      187.29519
+    ]
+  },
+  "Articulated_arms_1_Left_thumb_1_Left_replaceable_thumb_TPU_pad.stl": {
+    "assembly_path": "/Articulated arms:1/Left thumb:1/Left replaceable thumb TPU pad",
+    "size_mm_x_y_z": [
+      48.55798,
+      28.33542,
+      45.00287
+    ],
+    "native_bbox_min_mm": [
+      -129.52058,
+      191.8788,
+      193.02154
+    ]
+  },
+  "Articulated_arms_1_Left_thumb_1_Left_thumb_horn_M3_screw_9_0.stl": {
+    "assembly_path": "/Articulated arms:1/Left thumb:1/Left thumb horn M3 screw (9, 0)",
+    "size_mm_x_y_z": [
+      11.30326,
+      5.4,
+      7.53792
+    ],
+    "native_bbox_min_mm": [
+      -70.66861,
+      206.2087,
+      245.77084
+    ]
+  },
+  "Articulated_arms_1_Left_thumb_1_Left_thumb_horn_M3_screw_-9_0.stl": {
+    "assembly_path": "/Articulated arms:1/Left thumb:1/Left thumb horn M3 screw (-9, 0)",
+    "size_mm_x_y_z": [
+      11.30326,
+      5.4,
+      7.53792
+    ],
+    "native_bbox_min_mm": [
+      -76.82497,
+      206.2087,
+      228.85638
+    ]
+  },
+  "Articulated_arms_1_Left_thumb_1_Left_thumb_horn_M3_screw_0_9.stl": {
+    "assembly_path": "/Articulated arms:1/Left thumb:1/Left thumb horn M3 screw (0, 9)",
+    "size_mm_x_y_z": [
+      11.30326,
+      5.4,
+      7.53792
+    ],
+    "native_bbox_min_mm": [
+      -73.74679,
+      215.2087,
+      237.31361
+    ]
+  },
+  "Articulated_arms_1_Left_thumb_1_Left_thumb_horn_M3_screw_0_-9.stl": {
+    "assembly_path": "/Articulated arms:1/Left thumb:1/Left thumb horn M3 screw (0, -9)",
+    "size_mm_x_y_z": [
+      11.30326,
+      5.4,
+      7.53792
+    ],
+    "native_bbox_min_mm": [
+      -73.74679,
+      197.2087,
+      237.31361
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_four_lug_shoulder_chassis_and_bearing_pedestal.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right four lug shoulder chassis and bearing pedestal",
+    "size_mm_x_y_z": [
+      62.8,
+      68.4,
+      84.8
+    ],
+    "native_bbox_min_mm": [
+      -46.8,
+      -182.3087,
+      271.0
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_internal_shoulder_spreader.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right internal shoulder spreader",
+    "size_mm_x_y_z": [
+      54.0,
+      3.4,
+      84.0
+    ],
+    "native_bbox_min_mm": [
+      -47.0,
+      -109.9087,
+      272.0
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_M3x18_bolt_0.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder M3x18 bolt 0",
+    "size_mm_x_y_z": [
+      5.5,
+      21.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -42.75,
+      -125.3087,
+      276.25
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_M3_nut_0.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder M3 nut 0",
+    "size_mm_x_y_z": [
+      6.35085,
+      2.4,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -43.17543,
+      -109.0087,
+      276.25
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_M3x18_bolt_1.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder M3x18 bolt 1",
+    "size_mm_x_y_z": [
+      5.5,
+      21.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -42.75,
+      -125.3087,
+      346.25
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_M3_nut_1.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder M3 nut 1",
+    "size_mm_x_y_z": [
+      6.35085,
+      2.4,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -43.17543,
+      -109.0087,
+      346.25
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_M3x18_bolt_2.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder M3x18 bolt 2",
+    "size_mm_x_y_z": [
+      5.5,
+      21.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -2.75,
+      -125.3087,
+      276.25
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_M3_nut_2.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder M3 nut 2",
+    "size_mm_x_y_z": [
+      6.35085,
+      2.4,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -3.17543,
+      -109.0087,
+      276.25
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_M3x18_bolt_3.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder M3x18 bolt 3",
+    "size_mm_x_y_z": [
+      5.5,
+      21.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -2.75,
+      -125.3087,
+      346.25
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_M3_nut_3.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder M3 nut 3",
+    "size_mm_x_y_z": [
+      6.35085,
+      2.4,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -3.17543,
+      -109.0087,
+      346.25
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_ear_screw_-5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder ear screw (-5, -34.75)",
+    "size_mm_x_y_z": [
+      5.5,
+      12.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -27.75,
+      -153.9087,
+      276.5
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_ear_screw_-5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder ear screw (-5, 14.75)",
+    "size_mm_x_y_z": [
+      5.5,
+      12.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -27.75,
+      -153.9087,
+      326.0
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_ear_screw_5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder ear screw (5, -34.75)",
+    "size_mm_x_y_z": [
+      5.5,
+      12.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -17.75,
+      -153.9087,
+      276.5
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_shoulder_ear_screw_5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right shoulder ear screw (5, 14.75)",
+    "size_mm_x_y_z": [
+      5.5,
+      12.0,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -17.75,
+      -153.9087,
+      326.0
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_DS3240_40kg_class_shoulder_servo_envelope.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right DS3240 40kg class shoulder servo envelope",
+    "size_mm_x_y_z": [
+      20.0,
+      43.0,
+      54.5
+    ],
+    "native_bbox_min_mm": [
+      -30.0,
+      -165.6087,
+      276.75
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_pod_face_M2.5_socket_1.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right pod face M2.5 socket 1",
+    "size_mm_x_y_z": [
+      4.3,
+      9.6,
+      4.3
+    ],
+    "native_bbox_min_mm": [
+      -43.15,
+      -163.6087,
+      308.85
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_pod_face_M2.5_socket_2.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right pod face M2.5 socket 2",
+    "size_mm_x_y_z": [
+      4.3,
+      9.6,
+      4.3
+    ],
+    "native_bbox_min_mm": [
+      -22.15,
+      -163.6087,
+      332.85
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_pod_face_M2.5_socket_3.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right pod face M2.5 socket 3",
+    "size_mm_x_y_z": [
+      4.3,
+      9.6,
+      4.3
+    ],
+    "native_bbox_min_mm": [
+      -4.15,
+      -163.6087,
+      299.85
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_tapered_actuator_nacelle_with_three_cooling_louvers.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right tapered actuator nacelle with three cooling louvers",
+    "size_mm_x_y_z": [
+      53.59981,
+      40.8,
+      74.0
+    ],
+    "native_bbox_min_mm": [
+      -48.5,
+      -163.7087,
+      268.5
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_stepped_shoulder_register.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right stepped shoulder register",
+    "size_mm_x_y_z": [
+      38.2,
+      5.75,
+      38.2
+    ],
+    "native_bbox_min_mm": [
+      -39.1,
+      -167.1587,
+      294.9
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_journal_fork_socket_screw_-9.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right journal fork socket screw -9",
+    "size_mm_x_y_z": [
+      5.3,
+      16.65,
+      5.3
+    ],
+    "native_bbox_min_mm": [
+      5.35,
+      -189.9587,
+      302.35
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_journal_fork_socket_screw_9.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right journal fork socket screw 9",
+    "size_mm_x_y_z": [
+      5.3,
+      16.65,
+      5.3
+    ],
+    "native_bbox_min_mm": [
+      5.35,
+      -189.9587,
+      320.35
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_bearing_retainer_M2.5_socket_1.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right bearing retainer M2.5 socket 1",
+    "size_mm_x_y_z": [
+      4.0,
+      8.55,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -11.18127,
+      -191.3087,
+      322.81873
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_bearing_retainer_M2.5_socket_2.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right bearing retainer M2.5 socket 2",
+    "size_mm_x_y_z": [
+      4.0,
+      8.55,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -32.81873,
+      -191.3087,
+      322.81873
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_bearing_retainer_M2.5_socket_3.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right bearing retainer M2.5 socket 3",
+    "size_mm_x_y_z": [
+      4.0,
+      8.55,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -32.81873,
+      -191.3087,
+      301.18127
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_bearing_retainer_M2.5_socket_4.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right bearing retainer M2.5 socket 4",
+    "size_mm_x_y_z": [
+      4.0,
+      8.55,
+      4.0
+    ],
+    "native_bbox_min_mm": [
+      -11.18127,
+      -191.3087,
+      301.18127
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_outboard_journal_fork.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right outboard journal fork",
+    "size_mm_x_y_z": [
+      54.0,
+      5.0,
+      43.0
+    ],
+    "native_bbox_min_mm": [
+      -41.5,
+      -187.3087,
+      292.5
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_machined_annular_bearing_retainer.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right machined annular bearing retainer",
+    "size_mm_x_y_z": [
+      38.6,
+      2.45,
+      38.6
+    ],
+    "native_bbox_min_mm": [
+      -39.3,
+      -189.7587,
+      294.7
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_688_bearing_outer_race.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right 688 bearing outer race",
+    "size_mm_x_y_z": [
+      16.0,
+      5.0,
+      16.0
+    ],
+    "native_bbox_min_mm": [
+      -28.0,
+      -187.3087,
+      306.0
+    ]
+  },
+  "Articulated_arms_1_Right_fixed_1_1_Right_688_bearing_shield.stl": {
+    "assembly_path": "/Articulated arms:1/Right fixed (1):1/Right 688 bearing shield",
+    "size_mm_x_y_z": [
+      13.3,
+      4.3,
+      13.3
+    ],
+    "native_bbox_min_mm": [
+      -26.65,
+      -187.2087,
+      307.35
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_commercial_metal_shoulder_horn_reference.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right commercial metal shoulder horn reference",
+    "size_mm_x_y_z": [
+      28.0,
+      4.8,
+      28.0
+    ],
+    "native_bbox_min_mm": [
+      -34.0,
+      -167.7087,
+      300.0
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_shoulder_horn_bolt_9_0.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right shoulder horn bolt (9, 0)",
+    "size_mm_x_y_z": [
+      5.4,
+      12.5,
+      5.4
+    ],
+    "native_bbox_min_mm": [
+      -13.7,
+      -177.2087,
+      311.3
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_shoulder_horn_bolt_-9_0.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right shoulder horn bolt (-9, 0)",
+    "size_mm_x_y_z": [
+      5.4,
+      12.5,
+      5.4
+    ],
+    "native_bbox_min_mm": [
+      -31.7,
+      -177.2087,
+      311.3
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_shoulder_horn_bolt_0_9.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right shoulder horn bolt (0, 9)",
+    "size_mm_x_y_z": [
+      5.4,
+      12.5,
+      5.4
+    ],
+    "native_bbox_min_mm": [
+      -22.7,
+      -177.2087,
+      320.3
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_shoulder_horn_bolt_0_-9.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right shoulder horn bolt (0, -9)",
+    "size_mm_x_y_z": [
+      5.4,
+      12.5,
+      5.4
+    ],
+    "native_bbox_min_mm": [
+      -22.7,
+      -177.2087,
+      302.3
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_forked_shoulder_link_and_output_journal.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right forked shoulder link and output journal",
+    "size_mm_x_y_z": [
+      46.0,
+      20.2,
+      83.0
+    ],
+    "native_bbox_min_mm": [
+      -39.0,
+      -187.9087,
+      250.0
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_upper_armour_screw_-20.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right upper armour screw -20",
+    "size_mm_x_y_z": [
+      4.5,
+      9.7,
+      4.5
+    ],
+    "native_bbox_min_mm": [
+      -15.25,
+      -180.7087,
+      291.75
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_upper_armour_screw_-30.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right upper armour screw -30",
+    "size_mm_x_y_z": [
+      4.5,
+      9.7,
+      4.5
+    ],
+    "native_bbox_min_mm": [
+      -10.25,
+      -180.7087,
+      281.75
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_swept_shoulder_link_armour.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right swept shoulder link armour",
+    "size_mm_x_y_z": [
+      27.8,
+      4.4,
+      16.0
+    ],
+    "native_bbox_min_mm": [
+      -25.8,
+      -181.7087,
+      281.2
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_elbow_friction_disc_1.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right elbow friction disc 1",
+    "size_mm_x_y_z": [
+      17.8,
+      0.6,
+      17.8
+    ],
+    "native_bbox_min_mm": [
+      -11.9,
+      -171.9087,
+      251.1
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_elbow_friction_disc_2.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right elbow friction disc 2",
+    "size_mm_x_y_z": [
+      17.8,
+      0.6,
+      17.8
+    ],
+    "native_bbox_min_mm": [
+      -11.9,
+      -179.3087,
+      251.1
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_elbow_thrust_washer_1.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right elbow thrust washer 1",
+    "size_mm_x_y_z": [
+      18.0,
+      1.2,
+      18.0
+    ],
+    "native_bbox_min_mm": [
+      -12.0,
+      -184.1087,
+      251.0
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_elbow_thrust_washer_2.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right elbow thrust washer 2",
+    "size_mm_x_y_z": [
+      12.8,
+      0.9,
+      12.8
+    ],
+    "native_bbox_min_mm": [
+      -9.4,
+      -185.0087,
+      253.6
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_elbow_M5x20_socket_clamp_bolt.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right elbow M5x20 socket clamp bolt",
+    "size_mm_x_y_z": [
+      8.5,
+      25.0,
+      8.5
+    ],
+    "native_bbox_min_mm": [
+      -7.25,
+      -190.0087,
+      255.75
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_elbow_captive_M5_hex_nut.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right elbow captive M5 hex nut",
+    "size_mm_x_y_z": [
+      9.2376,
+      4.2,
+      8.0
+    ],
+    "native_bbox_min_mm": [
+      -7.6188,
+      -170.8087,
+      256.0
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_688_bearing_inner_race.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right 688 bearing inner race",
+    "size_mm_x_y_z": [
+      10.5,
+      5.0,
+      10.5
+    ],
+    "native_bbox_min_mm": [
+      -25.25,
+      -187.3087,
+      308.75
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_rotating_indexed_shaft_cap.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right rotating indexed shaft cap",
+    "size_mm_x_y_z": [
+      23.1,
+      2.93,
+      23.1
+    ],
+    "native_bbox_min_mm": [
+      -31.55,
+      -190.8387,
+      302.45
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_shaft_cap_painted_index.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right shaft cap painted index",
+    "size_mm_x_y_z": [
+      4.85,
+      0.56,
+      1.4
+    ],
+    "native_bbox_min_mm": [
+      -13.5,
+      -190.8187,
+      313.3
+    ]
+  },
+  "Articulated_arms_1_Right_lift_1_Right_journal_locking_socket_screw.stl": {
+    "assembly_path": "/Articulated arms:1/Right lift:1/Right journal locking socket screw",
+    "size_mm_x_y_z": [
+      5.5,
+      11.5,
+      5.5
+    ],
+    "native_bbox_min_mm": [
+      -22.75,
+      -193.3387,
+      311.25
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_forearm_fairing_screw_-71.5.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right forearm fairing screw -71.5",
+    "size_mm_x_y_z": [
+      4.5,
+      9.6,
+      4.5
+    ],
+    "native_bbox_min_mm": [
+      4.75,
+      -183.4087,
+      240.25
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_forearm_fairing_screw_-84.0.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right forearm fairing screw -84.0",
+    "size_mm_x_y_z": [
+      4.5,
+      9.6,
+      4.5
+    ],
+    "native_bbox_min_mm": [
+      -3.45,
+      -183.4087,
+      227.75
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_tapered_forearm_spar_and_bolted_wrist_saddle.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right tapered forearm spar and bolted wrist saddle",
+    "size_mm_x_y_z": [
+      31.44971,
+      16.8,
+      62.63151
+    ],
+    "native_bbox_min_mm": [
+      -20.14971,
+      -185.2087,
+      206.76849
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_vented_forearm_armour.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right vented forearm armour",
+    "size_mm_x_y_z": [
+      24.54988,
+      6.0,
+      26.0
+    ],
+    "native_bbox_min_mm": [
+      -11.74988,
+      -185.5087,
+      223.0
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_palm_with_three_slotted_wrap_fingers.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right palm with three slotted wrap fingers",
+    "size_mm_x_y_z": [
+      116.46823,
+      87.5,
+      81.64132
+    ],
+    "native_bbox_min_mm": [
+      -126.91671,
+      -231.9087,
+      175.98002
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_index_replaceable_TPU_can_pad.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right index replaceable TPU can pad",
+    "size_mm_x_y_z": [
+      20.11381,
+      25.62364,
+      36.26272
+    ],
+    "native_bbox_min_mm": [
+      -71.84704,
+      -176.03774,
+      179.34313
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_middle_replaceable_TPU_can_pad.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right middle replaceable TPU can pad",
+    "size_mm_x_y_z": [
+      20.11381,
+      25.62364,
+      36.26272
+    ],
+    "native_bbox_min_mm": [
+      -98.15844,
+      -176.03774,
+      188.91969
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_ring_replaceable_TPU_can_pad.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right ring replaceable TPU can pad",
+    "size_mm_x_y_z": [
+      20.11381,
+      25.62364,
+      36.26272
+    ],
+    "native_bbox_min_mm": [
+      -124.46983,
+      -176.03774,
+      198.49625
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_four_screw_palm_service_lid.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right four screw palm service lid",
+    "size_mm_x_y_z": [
+      14.82364,
+      46.0,
+      33.11242
+    ],
+    "native_bbox_min_mm": [
+      -21.59834,
+      -231.9087,
+      204.4161
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_palm_lid_M2.5_screw_-13_-22.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right palm lid M2.5 screw (-13, -22)",
+    "size_mm_x_y_z": [
+      12.94323,
+      4.6,
+      7.56418
+    ],
+    "native_bbox_min_mm": [
+      -26.84265,
+      -194.2087,
+      205.15852
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_palm_lid_M2.5_screw_-13_10.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right palm lid M2.5 screw (-13, 10)",
+    "size_mm_x_y_z": [
+      12.94323,
+      4.6,
+      7.56418
+    ],
+    "native_bbox_min_mm": [
+      -26.84265,
+      -226.2087,
+      205.15852
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_palm_lid_M2.5_screw_13_-22.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right palm lid M2.5 screw (13, -22)",
+    "size_mm_x_y_z": [
+      12.94323,
+      4.6,
+      7.56418
+    ],
+    "native_bbox_min_mm": [
+      -17.95013,
+      -194.2087,
+      229.59053
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_palm_lid_M2.5_screw_13_10.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right palm lid M2.5 screw (13, 10)",
+    "size_mm_x_y_z": [
+      12.94323,
+      4.6,
+      7.56418
+    ],
+    "native_bbox_min_mm": [
+      -17.95013,
+      -226.2087,
+      229.59053
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_MG996R_M3x10_ear_screw_-5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right MG996R M3x10 ear screw (-5, -34.75)",
+    "size_mm_x_y_z": [
+      13.0118,
+      5.5,
+      8.20054
+    ],
+    "native_bbox_min_mm": [
+      -58.46556,
+      -181.9087,
+      225.80895
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_MG996R_captive_M3_nut_-5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right MG996R captive M3 nut (-5, -34.75)",
+    "size_mm_x_y_z": [
+      4.42738,
+      5.5,
+      6.7887
+    ],
+    "native_bbox_min_mm": [
+      -50.67066,
+      -181.9087,
+      224.73049
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_MG996R_M3x10_ear_screw_-5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right MG996R M3x10 ear screw (-5, 14.75)",
+    "size_mm_x_y_z": [
+      13.0118,
+      5.5,
+      8.20054
+    ],
+    "native_bbox_min_mm": [
+      -58.46556,
+      -231.4087,
+      225.80895
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_MG996R_captive_M3_nut_-5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right MG996R captive M3 nut (-5, 14.75)",
+    "size_mm_x_y_z": [
+      4.42738,
+      5.5,
+      6.7887
+    ],
+    "native_bbox_min_mm": [
+      -50.67066,
+      -231.4087,
+      224.73049
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_MG996R_M3x10_ear_screw_5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right MG996R M3x10 ear screw (5, -34.75)",
+    "size_mm_x_y_z": [
+      13.0118,
+      5.5,
+      8.20054
+    ],
+    "native_bbox_min_mm": [
+      -55.04536,
+      -181.9087,
+      235.20587
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_MG996R_captive_M3_nut_5_-34.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right MG996R captive M3 nut (5, -34.75)",
+    "size_mm_x_y_z": [
+      4.42738,
+      5.5,
+      6.7887
+    ],
+    "native_bbox_min_mm": [
+      -47.25046,
+      -181.9087,
+      234.12742
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_MG996R_M3x10_ear_screw_5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right MG996R M3x10 ear screw (5, 14.75)",
+    "size_mm_x_y_z": [
+      13.0118,
+      5.5,
+      8.20054
+    ],
+    "native_bbox_min_mm": [
+      -55.04536,
+      -231.4087,
+      235.20587
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_MG996R_captive_M3_nut_5_14.75.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right MG996R captive M3 nut (5, 14.75)",
+    "size_mm_x_y_z": [
+      4.42738,
+      5.5,
+      6.7887
+    ],
+    "native_bbox_min_mm": [
+      -47.25046,
+      -231.4087,
+      234.12742
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_TowerPro_MG996R_11kgcm_servo_envelope_40.7x19.7x42.9mm.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right TowerPro MG996R 11kgcm servo envelope 40.7x19.7x42.9mm",
+    "size_mm_x_y_z": [
+      44.69067,
+      54.5,
+      31.16669
+    ],
+    "native_bbox_min_mm": [
+      -63.77759,
+      -231.1587,
+      214.72611
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_wrist_palm_M3x20_screw_-8.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right wrist palm M3x20 screw -8",
+    "size_mm_x_y_z": [
+      23.06652,
+      5.5,
+      11.86016
+    ],
+    "native_bbox_min_mm": [
+      -32.18888,
+      -182.6587,
+      208.37386
+    ]
+  },
+  "Articulated_arms_1_Right_elbow_1_Right_wrist_palm_M3x20_screw_8.stl": {
+    "assembly_path": "/Articulated arms:1/Right elbow:1/Right wrist palm M3x20 screw 8",
+    "size_mm_x_y_z": [
+      23.06652,
+      5.5,
+      11.86016
+    ],
+    "native_bbox_min_mm": [
+      -26.71656,
+      -182.6587,
+      223.40894
+    ]
+  },
+  "Articulated_arms_1_Right_thumb_1_Right_commercial_25T_thumb_horn_reference.stl": {
+    "assembly_path": "/Articulated arms:1/Right thumb:1/Right commercial 25T thumb horn reference",
+    "size_mm_x_y_z": [
+      12.65129,
+      26.0,
+      25.80009
+    ],
+    "native_bbox_min_mm": [
+      -70.03397,
+      -226.9087,
+      226.09672
+    ]
+  },
+  "Articulated_arms_1_Right_thumb_1_Right_rounded_servo-driven_thumb.stl": {
+    "assembly_path": "/Articulated arms:1/Right thumb:1/Right rounded servo-driven thumb",
+    "size_mm_x_y_z": [
+      74.10803,
+      39.6,
+      66.84997
+    ],
+    "native_bbox_min_mm": [
+      -135.07847,
+      -231.4087,
+      187.29519
+    ]
+  },
+  "Articulated_arms_1_Right_thumb_1_Right_replaceable_thumb_TPU_pad.stl": {
+    "assembly_path": "/Articulated arms:1/Right thumb:1/Right replaceable thumb TPU pad",
+    "size_mm_x_y_z": [
+      48.55798,
+      28.33542,
+      45.00287
+    ],
+    "native_bbox_min_mm": [
+      -129.52058,
+      -225.21423,
+      193.02154
+    ]
+  },
+  "Articulated_arms_1_Right_thumb_1_Right_thumb_horn_M3_screw_9_0.stl": {
+    "assembly_path": "/Articulated arms:1/Right thumb:1/Right thumb horn M3 screw (9, 0)",
+    "size_mm_x_y_z": [
+      11.30326,
+      5.4,
+      7.53792
+    ],
+    "native_bbox_min_mm": [
+      -70.66861,
+      -216.6087,
+      245.77084
+    ]
+  },
+  "Articulated_arms_1_Right_thumb_1_Right_thumb_horn_M3_screw_-9_0.stl": {
+    "assembly_path": "/Articulated arms:1/Right thumb:1/Right thumb horn M3 screw (-9, 0)",
+    "size_mm_x_y_z": [
+      11.30326,
+      5.4,
+      7.53792
+    ],
+    "native_bbox_min_mm": [
+      -76.82497,
+      -216.6087,
+      228.85638
+    ]
+  },
+  "Articulated_arms_1_Right_thumb_1_Right_thumb_horn_M3_screw_0_9.stl": {
+    "assembly_path": "/Articulated arms:1/Right thumb:1/Right thumb horn M3 screw (0, 9)",
+    "size_mm_x_y_z": [
+      11.30326,
+      5.4,
+      7.53792
+    ],
+    "native_bbox_min_mm": [
+      -73.74679,
+      -225.6087,
+      237.31361
+    ]
+  },
+  "Articulated_arms_1_Right_thumb_1_Right_thumb_horn_M3_screw_0_-9.stl": {
+    "assembly_path": "/Articulated arms:1/Right thumb:1/Right thumb horn M3 screw (0, -9)",
+    "size_mm_x_y_z": [
+      11.30326,
+      5.4,
+      7.53792
+    ],
+    "native_bbox_min_mm": [
+      -73.74679,
+      -207.6087,
+      237.31361
+    ]
+  }
+}

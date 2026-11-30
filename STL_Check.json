@@ -1,0 +1,11 @@
+{
+  "stl_files": 449,
+  "binary_stl_files": 449,
+  "triangles": 1838862,
+  "expected_triangles": 1838862,
+  "maximum_dimension_deviation_mm": 0.015945,
+  "maximum_mesh_to_solid_volume_difference_percent": 0.1399,
+  "nonmanifold_mesh_edges": 0,
+  "issues": [],
+  "passed": true
+}

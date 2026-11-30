@@ -1,0 +1,85 @@
+{
+  "fusion_archive_opened": true,
+  "active_fusion_document": "Robot_Final",
+  "assembly_file_bytes": 25639719,
+  "visible_assembly_bodies": 449,
+  "wheel_tyre_bodies": 4,
+  "chain_link_bodies": 108,
+  "arm_joints": [
+    {
+      "name": "Left DS3240 shoulder lift 0 to 95 deg",
+      "valid": true,
+      "suppressed": false,
+      "angle_deg": 17.0,
+      "limits_deg": [
+        0.0,
+        95.0
+      ]
+    },
+    {
+      "name": "Left M5 adjustable elbow",
+      "valid": true,
+      "suppressed": false,
+      "angle_deg": 7.0,
+      "limits_deg": [
+        -12.0,
+        12.0
+      ]
+    },
+    {
+      "name": "Left MG996R grip 0 to 55 deg",
+      "valid": true,
+      "suppressed": false,
+      "angle_deg": -24.0,
+      "limits_deg": [
+        -55.0,
+        0.0
+      ]
+    },
+    {
+      "name": "Right DS3240 shoulder lift 0 to 95 deg",
+      "valid": true,
+      "suppressed": false,
+      "angle_deg": 17.0,
+      "limits_deg": [
+        0.0,
+        95.0
+      ]
+    },
+    {
+      "name": "Right M5 adjustable elbow",
+      "valid": true,
+      "suppressed": false,
+      "angle_deg": 7.0,
+      "limits_deg": [
+        -12.0,
+        12.0
+      ]
+    },
+    {
+      "name": "Right MG996R grip 0 to 55 deg",
+      "valid": true,
+      "suppressed": false,
+      "angle_deg": -24.0,
+      "limits_deg": [
+        -55.0,
+        0.0
+      ]
+    }
+  ],
+  "eyes": {
+    "Left": {
+      "lens_finish": "Optics | polished black lens",
+      "white_iris_and_highlights_visible": true,
+      "old_blue_inserts_hidden": true
+    },
+    "Right": {
+      "lens_finish": "Optics | polished black lens",
+      "white_iris_and_highlights_visible": true,
+      "old_blue_inserts_hidden": true
+    }
+  },
+  "desktop_stl_count": 449,
+  "standalone_body_dimensions_recorded": 449,
+  "passed": true
+}

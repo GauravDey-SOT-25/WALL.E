@@ -1,0 +1,59 @@
+{
+  "hidden_previous": [
+    "Left white iris ring",
+    "Left white primary catchlight",
+    "Left white secondary catchlight",
+    "Right white iris ring",
+    "Right white primary catchlight",
+    "Right white secondary catchlight"
+  ],
+  "eyes": {
+    "Left": {
+      "component": "Left eye rocker",
+      "lens": "Left eyeball with 10mm crank",
+      "lens_finish": "Optics | polished black lens",
+      "lens_center_cm": [
+        -2.8000000000000003,
+        6.8500000000000005,
+        15.700000000000001
+      ],
+      "lens_radius_mm": 19.0,
+      "iris_outer_diameter_mm": 24,
+      "iris_inner_diameter_mm": 20.9,
+      "coating_thickness_mm": 0.8,
+      "finish": "Optics | white enamel",
+      "markings": [
+        "Left white iris ring",
+        "Left white primary catchlight",
+        "Left white secondary catchlight"
+      ],
+      "source_iris_hidden": true,
+      "source_cornea_hidden": true
+    },
+    "Right": {
+      "component": "Right eye rocker",
+      "lens": "Right eyeball with 10mm crank",
+      "lens_finish": "Optics | polished black lens",
+      "lens_center_cm": [
+        -2.8000000000000003,
+        -0.55,
+        15.700000000000001
+      ],
+      "lens_radius_mm": 19.0,
+      "iris_outer_diameter_mm": 24,
+      "iris_inner_diameter_mm": 20.9,
+      "coating_thickness_mm": 0.8,
+      "finish": "Optics | white enamel",
+      "markings": [
+        "Right white iris ring",
+        "Right white primary catchlight",
+        "Right white secondary catchlight"
+      ],
+      "source_iris_hidden": true,
+      "source_cornea_hidden": true
+    }
+  },
+  "exported_archive": "/tmp/Robot_Final_thick_optics.f3d",
+  "archive_bytes": 25640339,
+  "success": true
+}
